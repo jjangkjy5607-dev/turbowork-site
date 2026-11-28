@@ -153,7 +153,7 @@ function level(list, t){ if (!list) return 0; let s = 0;
 
 
 { const pos = [], col = [], push = (c,a,cnt)=>{ for (let i = 0; i < cnt; i++) col.push(c[0]/255,c[1]/255,c[2]/255,a); };
-  D.ic.forEach((e,i)=>{ if (GROW.has('i'+i)) return; const it = D.items[e[0]], n0 = pos.length; curve(I[e[0]],H[e[1]],0.08,3,pos); push(COL[it[2]],0.05,(pos.length-n0)/3); });
+  D.ic.forEach((e,i)=>{ if (GROW.has('i'+i)) return; const it = D.items[e[0]], n0 = pos.length; curve(I[e[0]],H[e[1]],0.08,3,pos); push(COL[it[2]],0.05*Math.min(1,6135/D.ic.length),(pos.length-n0)/3); });
   D.cc.forEach((e,i)=>{ if (GROW.has('c'+i)) return; const a = D.hubs[e[0]], b = D.hubs[e[1]], n0 = pos.length; curve(H[e[0]],H[e[1]],0.25,6,pos);
     push(mix(COL[a.g],COL[b.g],.5),0.05 + 0.1*CCR[i],(pos.length-n0)/3); });
   const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos,3)); g.setAttribute('color', new THREE.Float32BufferAttribute(col,4));
