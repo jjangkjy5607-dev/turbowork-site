@@ -77,6 +77,8 @@ const renderer = new THREE.WebGLRenderer({antialias:true, preserveDrawingBuffer:
 renderer.setPixelRatio(pr); renderer.setSize(innerWidth, innerHeight); renderer.setClearColor(0x03050a);
 document.body.prepend(renderer.domElement);
 const scene = new THREE.Scene();
+scene.fog = new THREE.Fog(0x03050a, 1, 4000);   // 멀리 있는 것은 어둡게: 선이 한 장으로 겹쳐 납작해 보이는 것을 깊이로 풀어 줌
+function fogFit(){ const d = cam.position.distanceTo(ctl.target); scene.fog.near = d - 330; scene.fog.far = d + 480; }
 const cam = new THREE.PerspectiveCamera(42, innerWidth/innerHeight, 1, 6000);
 const ctl = new OrbitControls(cam, renderer.domElement);
 ctl.enableDamping = true; ctl.dampingFactor = 0.08; ctl.minDistance = 40; ctl.maxDistance = 2600; ctl.rotateSpeed = 0.7;
@@ -179,7 +181,7 @@ const GL = (()=>{ const m = new Map(), lines = [], LI_IC = [], LI_CC = [];
     lines.push(L); return L; };
   let grow;
   D.ic.forEach((e,i)=>{ grow = GROW.get('i'+i);
-    LI_IC[i] = add(fIC.get(i), e[2], COL[D.items[e[0]][2]], 1.0, I[e[0]], H[e[1]], 0.08, grow == null ? 8 : 12, crowd(e[1])); });
+    LI_IC[i] = add(fIC.get(i), e[2], COL[D.items[e[0]][2]], 1.0, I[e[0]], H[e[1]], 0.08, grow == null ? 8 : 12, 0.55*crowd(e[1])); });
   D.cc.forEach((e,i)=>{ const p = CCR[i]; grow = GROW.get('c'+i);
     LI_CC[i] = add(fCC.get(i), p, mix(COL[D.hubs[e[0]].g],COL[D.hubs[e[1]].g],.5), p > 0.85 ? 2.0 : p > 0.6 ? 1.5 : 1.1, H[e[0]], H[e[1]], 0.25, 16, crowd(e[0], e[1])); });
   const groups = [...m.values()].map(o=>{ const g = new LineSegmentsGeometry(); g.setPositions(o.pos); g.setColors(new Float32Array(o.pos.length));
@@ -201,10 +203,10 @@ const GL = (()=>{ const m = new Map(), lines = [], LI_IC = [], LI_CC = [];
 const PT = (()=>{ const pos = [], col = [], size = [], kind = [], dyn = [], IT = [], HB = [], SP = [];
   D.items.forEach((it,i)=>{ const c = COL[it[2]], f = fIt.get(i) || [];
     IT[i] = {p: pos.length/3, rf: f, lf: [], born: BORN_IT.has(i) ? BORN_IT.get(i) : null, real: lastReal(f)}; dyn.push(IT[i]);
-    pos.push(I[i].x,I[i].y,I[i].z); col.push(c[0]/255,c[1]/255,c[2]/255,0.35); size.push(2.4); kind.push(0); });
+    pos.push(I[i].x,I[i].y,I[i].z); col.push(c[0]/255,c[1]/255,c[2]/255,0.7); size.push(8); kind.push(0); });
   D.hubs.forEach((n,i)=>{ const c = COL[n.g], f = fHub.get(i) || [];
     HB[i] = {p: pos.length/3, rf: f, lf: [], born: null, real: lastReal(f)}; dyn.push(HB[i]);
-    pos.push(H[i].x,H[i].y,H[i].z); col.push(c[0]/255,c[1]/255,c[2]/255,0.55); size.push(3 + 4*n.s); kind.push(0);
+    pos.push(H[i].x,H[i].y,H[i].z); col.push(c[0]/255,c[1]/255,c[2]/255,0.55); size.push(6 + 8*n.s); kind.push(0);
     if (n.learn){ pos.push(H[i].x,H[i].y,H[i].z); col.push(1,1,1,0.5); size.push((6 + 4*n.s)*2.2); kind.push(2); } });
   for (let s = 0; s < SPAWN; s++){ SP[s] = {p: pos.length/3, rf: [], lf: [], born: null, real: 0, off: true, sp: true}; dyn.push(SP[s]);
     pos.push(0,0,0); col.push(1,1,1,0.35); size.push(2.6); kind.push(0); }
@@ -212,18 +214,18 @@ const PT = (()=>{ const pos = [], col = [], size = [], kind = [], dyn = [], IT =
   g.setAttribute('position', new THREE.Float32BufferAttribute(pos,3)); g.setAttribute('color', new THREE.Float32BufferAttribute(col,4));
   g.setAttribute('size', new THREE.Float32BufferAttribute(size,1)); g.setAttribute('kind', new THREE.Float32BufferAttribute(kind,1));
   const actAttr = new THREE.BufferAttribute(act, 1); actAttr.setUsage(THREE.DynamicDrawUsage); g.setAttribute('act', actAttr);
-  const mat = new THREE.ShaderMaterial({transparent:true, depthWrite:false, uniforms:{uScale:{value:1}, uT:BR.uT, uAmp:BR.uAmp},
-    vertexShader: BREATH + `attribute float size; attribute float kind; attribute float act; attribute vec4 color; varying vec4 vC; varying float vK; varying float vA; uniform float uScale;
+  const mat = new THREE.ShaderMaterial({transparent:true, depthWrite:false, uniforms:{uScale:{value:1}, uT:BR.uT, uAmp:BR.uAmp, uN:{value:1}, uF:{value:4000}},
+    vertexShader: BREATH + `attribute float size; attribute float kind; attribute float act; attribute vec4 color; varying vec4 vC; varying float vK; varying float vA; varying float vD; uniform float uScale;
       void main(){ if (act < -0.5){ gl_Position = vec4(2.0, 2.0, 2.0, 1.0); gl_PointSize = 0.0; return; }
         vec4 mv = modelViewMatrix*vec4(breath(position),1.0); gl_Position = projectionMatrix*mv;
-        gl_PointSize = size*(1.0 + 2.2*act)*uScale/max(1.0,-mv.z); vC = color; vK = kind; vA = act; }`,
-    fragmentShader:`varying vec4 vC; varying float vK; varying float vA;
+        gl_PointSize = size*(1.0 + 2.2*act)*uScale/max(1.0,-mv.z); vC = color; vK = kind; vA = act; vD = -mv.z; }`,
+    fragmentShader:`varying vec4 vC; varying float vK; varying float vA; varying float vD; uniform float uN; uniform float uF;
       void main(){ float d = length(gl_PointCoord-0.5)*2.0; if (d > 1.0) discard;
         if (vK > 1.5){ gl_FragColor = vec4(vC.rgb, vC.a*smoothstep(0.14,0.0,abs(d-0.86))); return; }
         float body = smoothstep(1.0, 0.7, d), core = smoothstep(0.42, 0.0, d)*vA;
         vec3 c = mix(vC.rgb, vec3(1.0), core*0.55);
         float a = vC.a*body*(1.0 - vA) + vA*(0.3*(1.0 - d) + core);
-        gl_FragColor = vec4(c, clamp(a, 0.0, 1.0)); }`});
+        float fd = clamp((vD - uN)/(uF - uN), 0.0, 1.0); gl_FragColor = vec4(c, clamp(a, 0.0, 1.0)*(1.0 - 0.7*fd)); }`});
   const pts = new THREE.Points(g, mat); pts.frustumCulled = false; scene.add(pts);
   return {mat, act, actAttr, dyn, IT, HB, SP, g}; })();
 
@@ -399,7 +401,7 @@ fit(); home(); connect();
 const FPS = /fps/.test(location.search) ? {n:0, t:0} : null;
 let last = 0;
 function loop(ms){ requestAnimationFrame(loop); if (ms - last < 15) return; last = ms;
-  ctl.update(); draw(ms/1000);
+  ctl.update(); fogFit(); PT.mat.uniforms.uN.value = scene.fog.near; PT.mat.uniforms.uF.value = scene.fog.far; draw(ms/1000);
   if (FPS){ FPS.n++; if (ms - FPS.t > 1000){ document.getElementById('hint').textContent = Math.round(FPS.n*1000/(ms-FPS.t)) + ' fps'; FPS.n = 0; FPS.t = ms; } } }
 STILL ? (draw(T_STILL), document.body.setAttribute('data-ready','1')) : requestAnimationFrame(loop);
 </script></body></html>
