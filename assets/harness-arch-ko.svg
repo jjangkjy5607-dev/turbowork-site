@@ -51,7 +51,7 @@
 <rect class="n bread" x="230" y="1222" width="230" height="64" rx="12"/><text class="t b" x="345.0" y="1249.0">규약 검수 재확인</text><text class="t s" x="345.0" y="1268.0">세션이 끝난 코드로</text>
 <rect class="n red" x="800" y="1208" width="170" height="104" rx="12"/><text class="t b" x="885.0" y="1246.0">최종 검수</text><text class="t s" x="885.0" y="1265.0">결함 3축 · 명세 반영</text><text class="t s" x="885.0" y="1284.0">AI의 '완료'는 근거 아님</text>
 <rect class="n red" x="230" y="1350" width="230" height="70" rx="12"/><text class="t b" x="345.0" y="1380.0">실패 랙 기록</text><text class="t s" x="345.0" y="1399.0">사고 수준 올려 새 세션</text>
-<rect class="n hum" x="30" y="1350" width="160" height="70" rx="12"/><text class="t b" x="110.0" y="1380.0">Council 결정</text><text class="t s" x="110.0" y="1399.0">4회째 FAIL · 명세 변경</text>
+<rect class="n hum" x="30" y="1350" width="160" height="70" rx="12"/><text class="t b" x="110.0" y="1380.0">어려운 문제 보관소</text><text class="t s" x="110.0" y="1399.0">5회째 FAIL · 자체 검수</text>
 <rect class="n note" x="800" y="1456" width="170" height="90" rx="12"/><text class="t b" x="885.0" y="1487.0">API 장애</text><text class="t s" x="885.0" y="1506.0">3회 재시도 → 대기</text><text class="t s" x="885.0" y="1525.0">자체 PASS 없음</text>
 <rect class="n bread" x="230" y="1456" width="230" height="96" rx="12"/><text class="t b" x="345.0" y="1490.0">지문 · 트리 · 로그 대조</text><text class="t s" x="345.0" y="1509.0">검수한 트리 그대로 커밋</text><text class="t s" x="345.0" y="1528.0">다른 작업이 끼면 중단</text>
 <rect class="n fill" x="540" y="1470" width="220" height="70" rx="12"/><text class="t b" x="650.0" y="1500.0">다음 세션 인계 접수</text><text class="t s" x="650.0" y="1519.0">= Step 완료</text>
@@ -83,9 +83,9 @@
 <path class="ar " d="M345,1112 V1130" marker-end="url(#mn)"/><path class="fl " d="M345,1112 V1130" pathLength="100" style="animation-delay:7.6s"/>
 <path class="ar " d="M345,1202 V1220" marker-end="url(#mn)"/><path class="fl " d="M345,1202 V1220" pathLength="100" style="animation-delay:8.0s"/>
 <path class="ar " d="M460,1254 H798" marker-end="url(#mn)"/><path class="fl " d="M460,1254 H798" pathLength="100" style="animation-delay:8.4s"/>
-<path class="ar fail" d="M830,1312 V1385 H462" marker-end="url(#mf)"/><path class="fl fail" d="M830,1312 V1385 H462" pathLength="100" style="animation-delay:8.8s"/><text class="t el ng" x="740" y="1378" style="text-anchor:middle">FAIL 1~3회</text>
+<path class="ar fail" d="M830,1312 V1385 H462" marker-end="url(#mf)"/><path class="fl fail" d="M830,1312 V1385 H462" pathLength="100" style="animation-delay:8.8s"/><text class="t el ng" x="740" y="1378" style="text-anchor:middle">FAIL 1~4회</text>
 <path class="ar fail" d="M230,1370 H212 V533 H228" marker-end="url(#mf)"/><path class="fl fail" d="M230,1370 H212 V533 H228" pathLength="100" style="animation-delay:9.2s"/>
-<path class="ar fail" d="M230,1405 H192" marker-end="url(#mf)"/><path class="fl fail" d="M230,1405 H192" pathLength="100" style="animation-delay:9.6s"/><text class="t el ng" x="211" y="1434" style="text-anchor:middle">4회째</text>
+<path class="ar fail" d="M230,1405 H192" marker-end="url(#mf)"/><path class="fl fail" d="M230,1405 H192" pathLength="100" style="animation-delay:9.6s"/><text class="t el ng" x="211" y="1434" style="text-anchor:middle">5회째</text>
 <path class="ar fail" d="M950,1312 V1454" marker-end="url(#mf)"/><path class="fl fail" d="M950,1312 V1454" pathLength="100" style="animation-delay:10.0s"/>
 <path class="ar pass" d="M870,1312 V1442 H345 V1454" marker-end="url(#mp)"/><path class="fl pass" d="M870,1312 V1442 H345 V1454" pathLength="100" style="animation-delay:10.4s"/><text class="t el ok" x="878" y="1340" style="text-anchor:start">PASS</text>
 <path class="ar " d="M460,1505 H538" marker-end="url(#mn)"/><path class="fl " d="M460,1505 H538" pathLength="100" style="animation-delay:10.8s"/>

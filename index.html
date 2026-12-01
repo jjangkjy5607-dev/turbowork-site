@@ -131,7 +131,7 @@ footer { margin:72px 0 0; padding:22px 0 40px; border-top:1px solid var(--line);
   <p class="lead">Turbowork is a one-founder software company in South Korea. Every product — desktop tools for sellers and creators,
     games, contest entries — is written by AI coding agents inside the Red-Sandwich Harness, where locked specs, hard code limits
     and an independent red-team auditor decide what ships.</p>
-  <p class="kitcta"><a class="go" href="https://turboworkai.gumroad.com/l/sandwich-workflow-kit?utm_source=turbowork&amp;utm_medium=site&amp;utm_campaign=kit_free" target="_blank" rel="noopener">Get the free Sandwich Workflow Kit →</a><span>Paid kit coming soon</span></p>
+  <p class="kitcta"><a class="go" href="https://turboworkai.gumroad.com/l/sandwich-workflow-kit?utm_source=turbowork&amp;utm_medium=site&amp;utm_campaign=kit_free" target="_blank" rel="noopener">Get the Sandwich Workflow Kit →</a><span>Paid kit coming soon</span></p>
   <ul class="facts">
     <li><b>TJ Soft</b> (티제이소프트) · trade name Turbowork</li>
     <li>Business reg. <b>208-08-97463</b></li>
@@ -149,7 +149,7 @@ footer { margin:72px 0 0; padding:22px 0 40px; border-top:1px solid var(--line);
   <p class="why-claim">AI coding stops being a chat you trust and becomes a production line you can audit.</p>
   <div class="cards why-cards">
     <div class="card"><h3>The builder never grades itself</h3><p>Every step gets two audits by a model from another vendor. The runner — not the coding agent — calls the final audit and keeps the verdict.</p></div>
-    <div class="card"><h3>Ship exactly what passed</h3><p>Only the git tree that passed audit is committed. If one byte changes in between, nothing ships. A fourth failure stops for a human.</p></div>
+    <div class="card"><h3>Ship exactly what passed</h3><p>Only the git tree that passed audit is committed. If one byte changes in between, nothing ships. After five failed audits, a leftover defect that doesn't block the program goes to a hard-problem shelf; one that does stops for a human.</p></div>
     <div class="card"><h3>Mistakes don't repeat</h3><p>195 recorded failures, each written as trigger · environment · break point · guard. Every new session reads them before it starts.</p></div>
     <div class="card"><h3>Cheap to run</h3><p>About $0.57 per build session and $0.01 per rule audit, so every step can afford an independent review.</p></div>
   </div>
@@ -160,7 +160,7 @@ footer { margin:72px 0 0; padding:22px 0 40px; border-top:1px solid var(--line);
   <figure class="arch"><img src="assets/learning-loop-en.svg" alt="Learning loop: an AI session builds a step; failures go to the failure rack, fixes that pass become skills; the next session reads both first. Moving onto a dedicated search server (Failure RAG and Success RAG), in progress." loading="lazy">
     <figcaption>Red: failures · green: fixes that passed · orange: the loop every new session runs · dashed blue: in progress.</figcaption></figure>
 
-  <h2 style="margin-top:56px">What it built in seven weeks</h2>
+  <h2 style="margin-top:56px">What it built in its first seven weeks</h2>
   <p>One founder, one main PC and a home RAG server, from incorporation on Sept 30, 2026. Every item is on a card in the <a href="#portfolio">portfolio</a> with its own run-log numbers.</p>
   <div class="stats">
     <div class="stat"><b>20</b><span>projects run through the harness</span></div>
@@ -217,7 +217,7 @@ footer { margin:72px 0 0; padding:22px 0 40px; border-top:1px solid var(--line);
       <li>Machine checks: code size and complexity hooks run on every save.</li>
       <li>Audit LLM · Rule (GPT, a different vendor): checks the diff against the written rules.</li>
       <li>Audit request: the session only leaves a request file; the Runner reads it and calls the Audit LLM · Final (GPT, a different vendor).</li>
-      <li>FAIL: Final audit sorts findings into Blockers and non-blockers. Blockers come back all at once, go into Failure RAG, Effort rises one level (low → medium → high) and a new session fixes them in one patch.</li>
+      <li>FAIL: Final audit sorts findings into Blockers and non-blockers. Blockers come back all at once, go into Failure RAG, Effort rises one level (low → medium → high → xhigh) and a new session fixes them in one patch.</li>
       <li>Known issues: non-blockers do not stop the Step; they wait in Known issues, and a Defect analyst (subagent) groups them and links them to a later Step that touches the same file.</li>
       <li>PASS: only the audited tree is committed; some Steps also wait at the Human gate (Playtest) before the next Step starts.</li>
       <li>Milestone: Final audit (full) checks the whole milestone and clears the remaining Known issues in one consolidated patch.</li>
@@ -262,7 +262,7 @@ footer { margin:72px 0 0; padding:22px 0 40px; border-top:1px solid var(--line);
   </div>
   <figure class="arch"><a href="assets/harness-arch-en-dark.svg" target="_blank" rel="noopener"><img src="assets/harness-arch-en-dark.svg" alt="Red-Sandwich Harness full mechanism: human, harness, AI session and independent audit lanes" loading="lazy"></a>
     <figcaption>Full mechanism — click to enlarge. Orange: enforced by the harness · green: AI work · red: independent audit &amp; failure handling · blue: human decisions.</figcaption></figure>
-  <p class="retry">FAIL → a new session with raised effort reads the failure rack and patches; 4th failure stops for a human decision.</p>
+  <p class="retry">FAIL → a new session with raised effort reads the failure rack and patches; after five failures, non-blocking leftovers go to a hard-problem shelf and only blocking ones stop for a human.</p>
   <div class="stats">
     <div class="stat"><b>97</b><span>written rules (R01–R101): 22 enforced by code hooks, 33 judged by a GPT rule auditor, the rest are procedure</span></div>
     <div class="stat"><b>112 / 112</b><span>harness self-tests passed (deliberately broken dummy projects)</span></div>
@@ -276,7 +276,7 @@ footer { margin:72px 0 0; padding:22px 0 40px; border-top:1px solid var(--line);
   <h2>Tech stack</h2>
   <p>Chosen per product; most tools run fully on the user's PC with no file uploads.</p>
   <div class="stack">
-    <div><h3>AI orchestration</h3><p>Claude Code (hooks, MCP, sub-agents), OpenAI &amp; Gemini APIs, PowerShell runner, Python tooling, memory &amp; CPU guards</p></div>
+    <div><h3>AI orchestration</h3><p>Claude Code (hooks, MCP, sub-agents), OpenAI API &amp; Codex CLI, PowerShell runner, Python tooling, memory &amp; CPU guards</p></div>
     <div><h3>Languages</h3><p>Python, TypeScript, Kotlin, Rust, C#, PowerShell</p></div>
     <div><h3>Desktop apps</h3><p>Tauri 2 + React, PySide6 / PyQt6, pywebview, PyInstaller, signed release ZIPs with SHA-256</p></div>
     <div><h3>AI / media</h3><p>PyTorch + CUDA, faster-whisper, TTS, Shap-E, TripoSG, FFmpeg (NVENC), Blender 5 add-ons, Remotion</p></div>
@@ -320,7 +320,7 @@ footer { margin:72px 0 0; padding:22px 0 40px; border-top:1px solid var(--line);
     <div class="card"><img class="shot" src="assets/p/cutcatch.webp" alt="CutCatch screen recorder features" loading="lazy" decoding="async"><h3>CutCatch</h3><div class="meta">Python, FFmpeg (NVENC) · installer 0.9.4</div><p>Screen recording and capture for Windows, with an automated lecture-recording mode.</p><div class="proof">152 tests passed</div></div>
     <div class="card"><img class="shot" src="assets/p/quickprompt.webp" alt="QuickPrompt reply popup" loading="lazy" decoding="async"><h3>QuickPrompt CS</h3><div class="meta">Python, PyQt6 · portable v1.1.1</div><p>One hotkey shows reply snippets beside the cursor and pastes into the original field.</p><div class="proof">87 tests, OK</div></div>
     <div class="card"><img class="shot" src="assets/p/seller.webp" alt="Cross-border seller margin calculator" loading="lazy" decoding="async"><h3>Seller automation</h3><div class="meta">Python, Naver Commerce API</div><p>Margin calculator, listing via API, order sheets for a live cross-border store; NStorePriceGuard watches competitor prices (changes locked).</p><div class="proof">528 · 172 tests passed</div></div>
-    <div class="card"><img class="shot" src="assets/p/dealbite.webp" alt="Dealbite calculator home" loading="lazy" decoding="async"><h3>Dealbite</h3><div class="meta">Live at <a href="https://dealbite.kr/tools/">dealbite.kr/tools</a></div><p>Free shopping calculators today; next, a price-history deal service that filters fake discounts.</p></div>
+    <div class="card"><img class="shot" src="assets/p/dealbite.webp" alt="Dealbite calculator home" loading="lazy" decoding="async"><h3>Dealbite</h3><div class="meta">Live at <a href="https://dealbite.kr/#tools">dealbite.kr</a></div><p>Free shopping calculators today; next, a price-history deal service that filters fake discounts.</p></div>
   </div>
 
   <div class="group">Engines, AI tools &amp; experiments</div>
@@ -350,7 +350,7 @@ footer { margin:72px 0 0; padding:22px 0 40px; border-top:1px solid var(--line);
   Turbowork (TJ Soft) · Daejeon, Republic of Korea · <a href="mailto:contact@turbowork.kr">contact@turbowork.kr</a> ·
   <a href="https://www.linkedin.com/in/taejin-eom-594b6244b/" target="_blank" rel="noopener">LinkedIn</a> ·
   <a href="https://github.com/jjangkjy5607-dev/red-sandwich-harness" target="_blank" rel="noopener">GitHub</a> ·
-  <a href="https://dealbite.kr/tools/">Dealbite calculators</a> ·
+  <a href="https://dealbite.kr/#tools">Dealbite calculators</a> ·
   <a href="wiki/">터보워크 위키 (한국어)</a> ·
   <a href="privacy/">Privacy policy</a>
 </footer>
