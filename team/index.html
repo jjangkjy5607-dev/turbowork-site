@@ -94,7 +94,8 @@ main{overflow-x:visible;padding:4px 12px 24px}.tree{width:auto;display:block}h1{
 }
 @media (min-width:901px){  /* 12-02 대표: 전략실 사진 간격·직책 줄바꿈, 경영지원 줄만 길게 내려오는 것 정리 */
 .card.sm .rl{display:block;height:auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;-webkit-line-clamp:unset;max-width:156px}
-.card.team{width:350px}.card.team .trow{gap:16px;margin-top:14px}
+.card.team,.card.side{width:340px}  /* 양옆 폭이 같아야 대표·NEON이 일자(12-02) */
+.card.team .trow{gap:16px;margin-top:14px}
 .card.team .mini{width:96px}.card.team .mini .ph{width:70px;height:70px}.card.team .mini .ph img{width:64px;height:64px}
 .card.team .mini i{white-space:nowrap;font-size:10.5px;line-height:1.5;height:16px}
 }
@@ -103,8 +104,9 @@ main{overflow-x:visible;padding:4px 12px 24px}.tree{width:auto;display:block}h1{
 .sand{position:relative;margin:78px auto 0;filter:drop-shadow(0 14px 18px rgba(0,0,0,.18))}
 .ly{position:relative;padding:16px 26px 18px;animation:drop .7s cubic-bezier(.2,1.4,.4,1) both}
 .ly .lh{font-size:14px;font-weight:900;color:#3b2205;text-align:center}.ly .lh i{font-style:normal;font-weight:600;font-size:12px;margin-left:8px;opacity:.8}
-.ly.l0{background:radial-gradient(ellipse 5px 2.5px at 50% 50%,#fff3d1 95%,transparent) 0 0/58px 30px,linear-gradient(#f7c36d,#e39a3b 70%,#d68a2c);
-border-radius:50% 50% 18px 18px/120px 120px 18px 18px;padding-top:44px;z-index:4}
+.ly.l0{background:radial-gradient(ellipse 3px 1.5px at 50% 50%,#e9c98d 95%,transparent) 0 0/26px 18px,linear-gradient(#fbecc8,#f6dca6);
+border:10px solid #c98636;border-bottom-width:6px;border-radius:34px 34px 10px 10px;padding-top:30px;z-index:4;
+box-shadow:inset 0 0 0 2px #e0a85a}
 .ly.l1{background:linear-gradient(#ffd43b 0 14px,#f76707 14px 16px,#fa5252 16px 30px,#c92a2a 30px 32px,#6fbf45 32px,#4f9e2c);margin-top:-6px;border-radius:10px;z-index:3;padding-top:44px}
 .ly.l1::before{content:"";position:absolute;left:-18px;right:-18px;top:22px;height:26px;
 background:radial-gradient(circle at 16px 16px,#8bd65c 15px,transparent 16px) 0 0/30px 26px repeat-x}
@@ -112,7 +114,9 @@ background:radial-gradient(circle at 16px 16px,#8bd65c 15px,transparent 16px) 0 
 .ly.l2{background:linear-gradient(#e8402f,#c92a2a);margin-top:-4px;border-radius:8px;z-index:2;padding-bottom:30px}
 .ly.l2::after{content:"";position:absolute;left:8%;right:8%;bottom:-14px;height:18px;
 background:radial-gradient(ellipse 9px 14px at 50% 0,#c92a2a 96%,transparent) 0 0/62px 18px repeat-x}
-.ly.l3{background:linear-gradient(#e7a548,#cf862b);margin-top:-4px;border-radius:14px 14px 50% 50%/14px 14px 46px 46px;padding-bottom:34px;z-index:1}
+.ly.l3{background:radial-gradient(ellipse 3px 1.5px at 50% 50%,#e9c98d 95%,transparent) 0 0/26px 18px,linear-gradient(#f6dca6,#fbecc8);
+border:10px solid #c98636;border-top-width:6px;margin-top:-4px;border-radius:10px 10px 34px 34px;padding-bottom:22px;z-index:1;
+box-shadow:inset 0 0 0 2px #e0a85a}
 .ly.l1{animation-delay:.12s}.ly.l2{animation-delay:.24s}.ly.l3{animation-delay:.36s}
 .pick{position:absolute;left:50%;top:-58px;width:4px;height:84px;background:#c9a36b;border-radius:2px;z-index:5;transform:translateX(-50%) rotate(4deg);
 animation:drop .7s .5s cubic-bezier(.2,1.4,.4,1) both}
@@ -128,7 +132,7 @@ display:flex;align-items:center;justify-content:center;font-size:26px;box-shadow
 .pp .r{font-size:11.5px;font-weight:700;color:#d9480f}.pp .k{font-size:10.5px;color:#666}.pp p{margin:3px 0 0;font-size:12px;color:#444}
 @media (prefers-reduced-motion:reduce){.ly,.pick,.pick b{animation:none}}
 @media (max-width:900px){.pgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.pgrid .pp{width:auto}.pp{flex-direction:column;align-items:center;text-align:center;padding:10px 8px}
-.pp .em{width:42px;height:42px;font-size:23px}.ly{padding:12px 12px 14px}.ly.l0{padding-top:36px;border-radius:50% 50% 14px 14px/70px 70px 14px 14px}
+.pp .em{width:42px;height:42px;font-size:23px}.ly{padding:12px 12px 14px}.ly.l0{padding-top:22px}
 .ly .lh i{display:block;margin:2px 0 0}.pipe{padding:0 12px}.pipe h2{font-size:18px}}
 
 [data-x]{cursor:pointer}[data-x]:focus-visible{outline:3px solid var(--c,#748ffc);outline-offset:2px}
