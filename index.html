@@ -230,7 +230,7 @@ footer { margin:72px 0 0; padding:22px 0 40px; border-top:1px solid var(--line);
       <div class="crew-tag"><b>Top bread</b><span>spec</span></div>
       <div class="crew-row">
         <div class="crew-c"><i>👑</i><div><b>Owner</b><small>Human · founder</small><p>Decides what to build; approves at playtest gates. Payments, deletes and deploys are human-only.</p><em>Final say</em></div></div>
-        <div class="crew-c"><i>🥖</i><div><b>Bread</b><small>Main builder · Claude Opus 5.5</small><p>Turns plans into Step specs and maintains the harness itself.</p><span>54 sub-agents</span><em>Self-tests 213 / 213</em><u class="g" style="--w:100%"></u></div></div>
+        <div class="crew-c"><i>🥖</i><div><b>Bread</b><small>Main builder · Claude Opus 5.5</small><p>Turns plans into Step specs and maintains the harness itself.</p><span>54 sub-agents</span><em>Self-tests 213 · 0 failed</em><u class="g" style="--w:100%"></u></div></div>
       </div>
     </div>
     <div class="crew-lane fill">
@@ -265,7 +265,7 @@ footer { margin:72px 0 0; padding:22px 0 40px; border-top:1px solid var(--line);
   <p class="retry">FAIL → a new session with raised effort reads the failure rack and patches; after five failures, non-blocking leftovers go to a hard-problem shelf and only blocking ones stop for a human.</p>
   <div class="stats">
     <div class="stat"><b>97</b><span>written rules (R01–R101): 22 enforced by code hooks, 33 judged by a GPT rule auditor, the rest are procedure</span></div>
-    <div class="stat"><b>112 / 112</b><span>harness self-tests passed (deliberately broken dummy projects)</span></div>
+    <div class="stat"><b>213 · 0 failed</b><span>harness self-tests on deliberately broken dummy projects (19 paid-API tests skipped)</span></div>
     <div class="stat"><b>5,289</b><span>regression tests passing in a single project (P.A.T, paper-trading only)</span></div>
     <div class="stat"><b>0</b><span>leftover temp files after 900 atomic state writes under load</span></div>
     <div class="stat"><b>2</b><span>independent audits per step — the builder never grades itself</span></div>
