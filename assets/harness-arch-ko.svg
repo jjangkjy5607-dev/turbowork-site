@@ -38,17 +38,17 @@
 <rect class="n bread" x="230" y="318" width="230" height="70" rx="12"/><text class="t b" x="345.0" y="348.0">Step 사전 점검</text><text class="t s" x="345.0" y="367.0">하위 공정 · 디스크 여유 · Step 잠금</text>
 <rect class="n bread" x="230" y="408" width="230" height="70" rx="12"/><text class="t b" x="345.0" y="438.0">테스트 보호</text><text class="t s" x="345.0" y="457.0">테스트 수정 잠금 · 숨긴 테스트 격리</text>
 <rect class="n bread" x="230" y="498" width="230" height="70" rx="12"/><text class="t b" x="345.0" y="528.0">새 AI 세션 시작</text><text class="t s" x="345.0" y="547.0">Step별 사고 수준 · 턴 상한</text>
-<rect class="n fill" x="540" y="498" width="220" height="70" rx="12"/><text class="t b" x="650.0" y="528.0">인계 접수 · 실패 랙 스캔</text><text class="t s" x="650.0" y="547.0">지난 실패 요약 먼저 읽기</text>
+<rect class="n fill" x="540" y="498" width="220" height="70" rx="12"/><text class="t b" x="650.0" y="528.0">인계 접수 · 실패 기록</text><text class="t s" x="650.0" y="547.0">첫 시도부터 지시문에 주입</text>
 <rect class="n fill" x="540" y="622" width="220" height="70" rx="12"/><text class="t b" x="650.0" y="652.0">코드 작성</text><text class="t s" x="650.0" y="671.0">Claude Code</text>
 <rect class="n bread" x="230" y="622" width="230" height="70" rx="12"/><text class="t b" x="345.0" y="652.0">기계 검사 훅</text><text class="t s" x="345.0" y="671.0">200줄 · 35줄 · 복잡도 5 · 금지 패턴</text>
 <rect class="n fill" x="540" y="716" width="220" height="70" rx="12"/><text class="t b" x="650.0" y="746.0">리뷰어 서브 에이전트</text><text class="t s" x="650.0" y="765.0">레퍼런스 비교 (최대 5회)</text>
 <rect class="n fill" x="540" y="810" width="220" height="70" rx="12"/><text class="t b" x="650.0" y="840.0">3대 직교 진단</text><text class="t s" x="650.0" y="859.0">입력 파괴 · 리소스 · 출시 결함</text>
-<rect class="n red" x="800" y="810" width="170" height="90" rx="12"/><text class="t b" x="885.0" y="841.0">규약 검수</text><text class="t s" x="885.0" y="860.0">규칙 위반만 판정</text><text class="t s" x="885.0" y="879.0">같은 위반 3회 → 정지</text>
+<rect class="n red" x="800" y="810" width="170" height="90" rx="12"/><text class="t b" x="885.0" y="841.0">규약 검수</text><text class="t s" x="885.0" y="860.0">마지막 Step만 세션이</text><text class="t s" x="885.0" y="879.0">PASS까지 · 최대 5회</text>
 <rect class="n fill" x="540" y="918" width="220" height="70" rx="12"/><text class="t b" x="650.0" y="948.0">검수 요청만 남기고 종료</text><text class="t s" x="650.0" y="967.0">테스트 로그 첨부</text>
 <rect class="n bread" x="230" y="918" width="230" height="70" rx="12"/><text class="t b" x="345.0" y="948.0">종료 검사 (Stop 훅)</text><text class="t s" x="345.0" y="967.0">3번 막히면 되돌림</text>
 <rect class="n bread" x="230" y="1042" width="230" height="70" rx="12"/><text class="t b" x="345.0" y="1072.0">커밋할 트리 먼저 고정</text><text class="t s" x="345.0" y="1091.0">파일 지문 기록</text>
 <rect class="n bread" x="230" y="1132" width="230" height="70" rx="12"/><text class="t b" x="345.0" y="1162.0">숨긴 테스트 · 변조 검사</text><text class="t s" x="345.0" y="1181.0">잠긴 파일 · 상태 · 예외 목록</text>
-<rect class="n bread" x="230" y="1222" width="230" height="64" rx="12"/><text class="t b" x="345.0" y="1249.0">규약 검수 재확인</text><text class="t s" x="345.0" y="1268.0">세션이 끝난 코드로</text>
+<rect class="n bread" x="230" y="1222" width="230" height="64" rx="12"/><text class="t b" x="345.0" y="1249.0">규약 검수 1회</text><text class="t s" x="345.0" y="1268.0">막지 않고 위반은 장부에</text>
 <rect class="n red" x="800" y="1208" width="170" height="104" rx="12"/><text class="t b" x="885.0" y="1246.0">최종 검수</text><text class="t s" x="885.0" y="1265.0">결함 3축 · 명세 반영</text><text class="t s" x="885.0" y="1284.0">AI의 '완료'는 근거 아님</text>
 <rect class="n red" x="230" y="1350" width="230" height="70" rx="12"/><text class="t b" x="345.0" y="1380.0">실패 랙 기록</text><text class="t s" x="345.0" y="1399.0">사고 수준 올려 새 세션</text>
 <rect class="n hum" x="30" y="1350" width="160" height="70" rx="12"/><text class="t b" x="110.0" y="1380.0">어려운 문제 보관소</text><text class="t s" x="110.0" y="1399.0">5회째 FAIL · 자체 검수</text>

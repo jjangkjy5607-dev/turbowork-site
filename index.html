@@ -155,8 +155,8 @@ footer { margin:72px 0 0; padding:22px 0 40px; border-top:1px solid var(--line);
   </div>
 
   <h2 style="margin-top:56px">A system that learns every day</h2>
-  <p>Every failure becomes a rule; every fix becomes a skill. 195 recorded failures and the approved skills are read by each new session —
-    the system gets stricter every day. We are moving this memory onto a dedicated search server (Failure RAG · Success RAG).</p>
+  <p>Every failure becomes a rule; every fix becomes a skill. 586 recorded failures and the approved skills are read by each new session —
+    the system gets stricter every day. This memory now runs on a dedicated search server (Failure RAG · Success RAG), and the related records go into each step's first prompt.</p>
   <figure class="arch"><img src="assets/learning-loop-en.svg" alt="Learning loop: an AI session builds a step; failures go to the failure rack, fixes that pass become skills; the next session reads both first. Both now run on a dedicated search server (Failure RAG and Success RAG) that every step reads first." loading="lazy">
     <figcaption>Red: failures · green: fixes that passed · orange: the loop every new session runs · blue: dedicated search server (live).</figcaption></figure>
 
@@ -212,10 +212,10 @@ footer { margin:72px 0 0; padding:22px 0 40px; border-top:1px solid var(--line);
   <div class="pm" data-pipeline-motion data-lang="en">
     <ol class="pm-steps" aria-label="How one step moves through the pipeline">
       <li>Spec: inputs, outputs and acceptance tests are fixed before any code.</li>
-      <li>LLM session (Main): the Runner opens a fresh LLM session (Claude Code) and hands it the Step spec; it loads the skills it needs, pulls related records from Failure RAG and Skill RAG, and hooks check every save.</li>
+      <li>LLM session (Main): the Runner opens a fresh LLM session (Claude Code) and hands it the Step spec with related records from Failure RAG and the project's failure rack already in the prompt, from the first try; the session loads the skills it needs, and hooks check every save.</li>
       <li>Sub-LLMs: the Main session can spawn helper LLMs in parallel (reviewer, comparer, worker). They only return results; PASS/FAIL comes from the Runner and the audit LLMs.</li>
       <li>Machine checks: code size and complexity hooks run on every save.</li>
-      <li>Audit LLM · Rule (GPT, a different vendor): checks the diff against the written rules.</li>
+      <li>Audit LLM · Rule (GPT, a different vendor): checks the diff against the written rules once per Step, after the session ends. It does not block: violations go to a rule ledger, and only the last Step fixes the ledger and must pass (up to 5 runs).</li>
       <li>Audit request: the session only leaves a request file; the Runner reads it and calls the Audit LLM · Final (GPT, a different vendor).</li>
       <li>FAIL: Final audit sorts findings into Blockers and non-blockers. Blockers come back all at once, go into Failure RAG, Effort rises one level (low → medium → high → xhigh) and a new session fixes them in one patch.</li>
       <li>Known issues: non-blockers do not stop the Step; they wait in Known issues, and a Defect analyst (subagent) groups them and links them to a later Step that touches the same file.</li>
