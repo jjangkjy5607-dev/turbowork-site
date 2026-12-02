@@ -23,7 +23,7 @@
 <path d="M640 320 C690 320 700 220 736 220" fill="none" stroke="#7ee0a8" stroke-width="2.4" marker-end="url(#m-7ee0a8)"/>
 <path d="M835 250 L835 410 L145 410 L145 254" fill="none" stroke="#ff7a33" stroke-width="2.4" marker-end="url(#m-ff7a33)"/>
 <text x="490" y="402" text-anchor="middle" font-size="14" font-weight="700" fill="#ff7a33">새 세션은 늘 지난번보다 엄격하게 시작한다</text>
-<rect x="200" y="432" width="580" height="62" rx="14" fill="#7aa7ff14" stroke="#7aa7ff" stroke-width="2" stroke-dasharray="7 6"/>
-<text x="490.0" y="458.0" text-anchor="middle" font-size="18" font-weight="700" fill="#eef1f6">전용 검색 서버로 옮기는 중</text>
-<text x="490.0" y="480.0" text-anchor="middle" font-size="14" font-weight="400" fill="#9aa3b2">Failure RAG · Success RAG — 구축 중</text>
+<rect x="200" y="432" width="580" height="62" rx="14" fill="#7aa7ff14" stroke="#7aa7ff" stroke-width="2"/>
+<text x="490.0" y="458.0" text-anchor="middle" font-size="18" font-weight="700" fill="#eef1f6">전용 검색 서버에서 운영 중</text>
+<text x="490.0" y="480.0" text-anchor="middle" font-size="14" font-weight="400" fill="#9aa3b2">Failure RAG · Success RAG — 구축 완료 · Step마다 먼저 읽음</text>
 </svg>
