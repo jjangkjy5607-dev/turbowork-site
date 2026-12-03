@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1930" role="img" aria-label="Red-Sandwich Harness — full mechanism">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 2144" role="img" aria-label="Red-Sandwich Harness — full mechanism">
 <style>
 .bg{fill:#fff}.lane{fill:#f6f7f9}.laneR{fill:#f3f8f5}.laneG{fill:#fdf3f3}
 .t{fill:#1d2128;font-family:'Pretendard','Malgun Gothic','Segoe UI',sans-serif;text-anchor:middle}
@@ -18,20 +18,30 @@
 .note{fill:#26230f}.ar{stroke:#8d97a8}.band{fill:#1c222c;stroke:#323a47}
 .bg{fill:#0d1017;fill-opacity:.55}.lane,.laneR,.laneG{fill-opacity:.75}</style>
 <defs><marker id="mn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7a8494"/></marker><marker id="mp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2fa36b"/></marker><marker id="mf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker></defs>
-<rect class="bg" width="1000" height="1930" rx="18"/>
-<rect class="lane" x="20" y="20" width="180" height="1780" rx="14"/>
+<rect class="bg" width="1000" height="2144" rx="18"/>
+<rect class="lane" x="20" y="20" width="180" height="1994" rx="14"/>
 <text class="t lh" x="110.0" y="52">Human</text>
-<rect class="laneR" x="220" y="20" width="250" height="1780" rx="14"/>
+<rect class="laneR" x="220" y="20" width="250" height="1994" rx="14"/>
 <text class="t lh" x="345.0" y="52">Harness (machine)</text>
-<rect class="lane" x="530" y="20" width="240" height="1780" rx="14"/>
+<rect class="lane" x="530" y="20" width="240" height="1994" rx="14"/>
 <text class="t lh" x="650.0" y="52">AI session</text>
-<rect class="laneG" x="790" y="20" width="190" height="1780" rx="14"/>
+<rect class="laneG" x="790" y="20" width="190" height="1994" rx="14"/>
 <text class="t lh" x="885.0" y="52">Independent audit (GPT)</text>
 <line class="sep" x1="20" x2="980" y1="100" y2="100"/><text class="t ph" x="972" y="116">0 Plan</text>
-<line class="sep" x1="20" x2="980" y1="300" y2="300"/><text class="t ph" x="972" y="316">1 Step start</text>
-<line class="sep" x1="20" x2="980" y1="604" y2="604"/><text class="t ph" x="972" y="620">2 Build</text>
-<line class="sep" x1="20" x2="980" y1="1024" y2="1024"/><text class="t ph" x="972" y="1040">3 Verdict &amp; commit</text>
-<line class="sep" x1="20" x2="980" y1="1578" y2="1578"/><text class="t ph" x="972" y="1594">4 Learning</text>
+<line class="sep" x1="20" x2="980" y1="514" y2="514"/><text class="t ph" x="972" y="530">1 Step start</text>
+<line class="sep" x1="20" x2="980" y1="818" y2="818"/><text class="t ph" x="972" y="834">2 Build</text>
+<line class="sep" x1="20" x2="980" y1="1238" y2="1238"/><text class="t ph" x="972" y="1254">3 Verdict &amp; commit</text>
+<line class="sep" x1="20" x2="980" y1="1792" y2="1792"/><text class="t ph" x="972" y="1808">4 Learning</text>
+<rect class="n note" x="26" y="124" width="948" height="194" rx="14" style="fill-opacity:.35"/>
+<text class="t el" x="42" y="146" style="text-anchor:start">Planning &amp; draft stage: creativity structure</text>
+<rect class="n fill" x="540" y="150" width="220" height="80" rx="12"/><text class="t b" x="650.0" y="176.0">3+ independent drafts</text><text class="t s" x="650.0" y="195.0">Own angle &amp; limits each</text><text class="t s" x="650.0" y="214.0">Go wide, deepen only the pick</text>
+<rect class="n red" x="800" y="150" width="170" height="80" rx="12"/><text class="t b" x="885.0" y="176.0">Critic</text><text class="t s" x="885.0" y="195.0">Separate from the maker</text><text class="t s" x="885.0" y="214.0">Critique &amp; revise ≤3×</text>
+<rect class="n hum" x="30" y="246" width="160" height="60" rx="12"/><text class="t b" x="110.0" y="271.0">Final pick</text><text class="t s" x="110.0" y="290.0">From a comparison table</text>
+<path class="ar " d="M760,180 H798" marker-end="url(#mn)"/><path class="fl " d="M760,180 H798" pathLength="100" style="animation-delay:0.0s"/>
+<path class="ar fail" d="M800,210 H762" marker-end="url(#mf)"/><path class="fl fail" d="M800,210 H762" pathLength="100" style="animation-delay:0.4s"/><text class="t el ng" x="780" y="228" style="text-anchor:middle">revise</text>
+<path class="ar " d="M650,230 V276 H192" marker-end="url(#mn)"/><path class="fl " d="M650,230 V276 H192" pathLength="100" style="animation-delay:0.8s"/>
+<path class="ar " d="M110,306 V330" marker-end="url(#mn)"/><path class="fl " d="M110,306 V330" pathLength="100" style="animation-delay:1.2s"/>
+<g transform="translate(0,214)">
 <rect class="n hum" x="30" y="118" width="160" height="70" rx="12"/><text class="t b" x="110.0" y="148.0">Write the plan</text><text class="t s" x="110.0" y="167.0">Blank template · approve</text>
 <rect class="n fill" x="540" y="118" width="220" height="70" rx="12"/><text class="t b" x="650.0" y="148.0">Spec conversion</text><text class="t s" x="650.0" y="167.0">Step docs · ≥3 sub-tasks</text>
 <rect class="n bread" x="230" y="205" width="230" height="70" rx="12"/><text class="t b" x="345.0" y="235.0">Plan-map check</text><text class="t s" x="345.0" y="254.0">Missing items · numbers · reasons</text>
@@ -61,42 +71,43 @@
 <rect class="n hum" x="30" y="1700" width="160" height="70" rx="12"/><text class="t b" x="110.0" y="1730.0">Play-test gate</text><text class="t s" x="110.0" y="1749.0">Declared steps only</text>
 <rect class="n note" x="540" y="1700" width="220" height="70" rx="12"/><text class="t b" x="650.0" y="1730.0">Metrics</text><text class="t s" x="650.0" y="1749.0">Rounds · rollbacks · cost</text>
 <rect class="n note" x="540" y="318" width="220" height="124" rx="12"/><text class="t b" x="650.0" y="348.0">Skills, loaded on demand</text><text class="t s" x="650.0" y="367.0">Start: failure rack · build rules</text><text class="t s" x="650.0" y="386.0">If declared: UI · game · trading</text><text class="t s" x="650.0" y="405.0">Before audit: review rules</text><text class="t s" x="650.0" y="424.0">MCP: off in unattended runs</text>
-<path class="ar " d="M190,153 H538" marker-end="url(#mn)"/><path class="fl " d="M190,153 H538" pathLength="100" style="animation-delay:0.0s"/>
-<path class="ar " d="M650,188 V240 H462" marker-end="url(#mn)"/><path class="fl " d="M650,188 V240 H462" pathLength="100" style="animation-delay:0.4s"/>
-<path class="ar fail" d="M230,240 H110 V190" marker-end="url(#mf)"/><path class="fl fail" d="M230,240 H110 V190" pathLength="100" style="animation-delay:0.8s"/><text class="t el" x="150" y="234" style="text-anchor:middle">fix</text>
-<path class="ar " d="M345,275 V316" marker-end="url(#mn)"/><path class="fl " d="M345,275 V316" pathLength="100" style="animation-delay:1.2s"/>
-<path class="ar " d="M345,388 V406" marker-end="url(#mn)"/><path class="fl " d="M345,388 V406" pathLength="100" style="animation-delay:1.6s"/>
-<path class="ar " d="M345,478 V496" marker-end="url(#mn)"/><path class="fl " d="M345,478 V496" pathLength="100" style="animation-delay:2.0s"/>
-<path class="ar " d="M460,533 H538" marker-end="url(#mn)"/><path class="fl " d="M460,533 H538" pathLength="100" style="animation-delay:2.4s"/>
-<path class="ar " d="M650,568 V620" marker-end="url(#mn)"/><path class="fl " d="M650,568 V620" pathLength="100" style="animation-delay:2.8s"/>
-<path class="ar " d="M650,442 V496" marker-end="url(#mn)"/><path class="fl " d="M650,442 V496" pathLength="100" style="animation-delay:3.2s"/>
-<path class="ar " d="M540,645 H462" marker-end="url(#mn)"/><path class="fl " d="M540,645 H462" pathLength="100" style="animation-delay:3.6s"/><text class="t el" x="500" y="636" style="text-anchor:middle">every save</text>
-<path class="ar fail" d="M460,672 H538" marker-end="url(#mf)"/><path class="fl fail" d="M460,672 H538" pathLength="100" style="animation-delay:4.0s"/><text class="t el ng" x="500" y="692" style="text-anchor:middle">blocked at once</text>
-<path class="ar " d="M650,692 V714" marker-end="url(#mn)"/><path class="fl " d="M650,692 V714" pathLength="100" style="animation-delay:4.4s"/>
-<path class="ar " d="M650,786 V808" marker-end="url(#mn)"/><path class="fl " d="M650,786 V808" pathLength="100" style="animation-delay:4.8s"/>
-<path class="ar " d="M760,834 H798" marker-end="url(#mn)"/><path class="fl " d="M760,834 H798" pathLength="100" style="animation-delay:5.2s"/>
-<path class="ar fail" d="M800,866 H762" marker-end="url(#mf)"/><path class="fl fail" d="M800,866 H762" pathLength="100" style="animation-delay:5.6s"/>
-<path class="ar " d="M650,880 V916" marker-end="url(#mn)"/><path class="fl " d="M650,880 V916" pathLength="100" style="animation-delay:6.0s"/>
-<path class="ar " d="M540,943 H462" marker-end="url(#mn)"/><path class="fl " d="M540,943 H462" pathLength="100" style="animation-delay:6.4s"/>
-<path class="ar pass" d="M460,972 H538" marker-end="url(#mp)"/><path class="fl pass" d="M460,972 H538" pathLength="100" style="animation-delay:6.8s"/><text class="t el ok" x="500" y="992" style="text-anchor:middle">must pass</text>
-<path class="ar " d="M650,988 V1010 H345 V1040" marker-end="url(#mn)"/><path class="fl " d="M650,988 V1010 H345 V1040" pathLength="100" style="animation-delay:7.2s"/>
-<path class="ar " d="M345,1112 V1130" marker-end="url(#mn)"/><path class="fl " d="M345,1112 V1130" pathLength="100" style="animation-delay:7.6s"/>
-<path class="ar " d="M345,1202 V1220" marker-end="url(#mn)"/><path class="fl " d="M345,1202 V1220" pathLength="100" style="animation-delay:8.0s"/>
-<path class="ar " d="M460,1254 H798" marker-end="url(#mn)"/><path class="fl " d="M460,1254 H798" pathLength="100" style="animation-delay:8.4s"/>
-<path class="ar fail" d="M830,1312 V1385 H462" marker-end="url(#mf)"/><path class="fl fail" d="M830,1312 V1385 H462" pathLength="100" style="animation-delay:8.8s"/><text class="t el ng" x="740" y="1378" style="text-anchor:middle">FAIL 1-4</text>
-<path class="ar fail" d="M230,1370 H212 V533 H228" marker-end="url(#mf)"/><path class="fl fail" d="M230,1370 H212 V533 H228" pathLength="100" style="animation-delay:9.2s"/>
-<path class="ar fail" d="M230,1405 H192" marker-end="url(#mf)"/><path class="fl fail" d="M230,1405 H192" pathLength="100" style="animation-delay:9.6s"/><text class="t el ng" x="211" y="1434" style="text-anchor:middle">5th</text>
-<path class="ar fail" d="M950,1312 V1454" marker-end="url(#mf)"/><path class="fl fail" d="M950,1312 V1454" pathLength="100" style="animation-delay:10.0s"/>
-<path class="ar pass" d="M870,1312 V1442 H345 V1454" marker-end="url(#mp)"/><path class="fl pass" d="M870,1312 V1442 H345 V1454" pathLength="100" style="animation-delay:10.4s"/><text class="t el ok" x="878" y="1340" style="text-anchor:start">PASS</text>
-<path class="ar " d="M460,1505 H538" marker-end="url(#mn)"/><path class="fl " d="M460,1505 H538" pathLength="100" style="animation-delay:10.8s"/>
-<path class="ar " d="M650,1540 V1564 H345 V1594" marker-end="url(#mn)"/><path class="fl " d="M650,1540 V1564 H345 V1594" pathLength="100" style="animation-delay:11.2s"/>
-<path class="ar " d="M230,1631 H192" marker-end="url(#mn)"/><path class="fl " d="M230,1631 H192" pathLength="100" style="animation-delay:11.6s"/>
-<path class="ar " d="M300,1666 V1735 H192" marker-end="url(#mn)"/><path class="fl " d="M300,1666 V1735 H192" pathLength="100" style="animation-delay:12.0s"/>
+<path class="ar " d="M190,153 H538" marker-end="url(#mn)"/><path class="fl " d="M190,153 H538" pathLength="100" style="animation-delay:1.6s"/>
+<path class="ar " d="M650,188 V240 H462" marker-end="url(#mn)"/><path class="fl " d="M650,188 V240 H462" pathLength="100" style="animation-delay:2.0s"/>
+<path class="ar fail" d="M230,240 H110 V190" marker-end="url(#mf)"/><path class="fl fail" d="M230,240 H110 V190" pathLength="100" style="animation-delay:2.4s"/><text class="t el" x="150" y="234" style="text-anchor:middle">fix</text>
+<path class="ar " d="M345,275 V316" marker-end="url(#mn)"/><path class="fl " d="M345,275 V316" pathLength="100" style="animation-delay:2.8s"/>
+<path class="ar " d="M345,388 V406" marker-end="url(#mn)"/><path class="fl " d="M345,388 V406" pathLength="100" style="animation-delay:3.2s"/>
+<path class="ar " d="M345,478 V496" marker-end="url(#mn)"/><path class="fl " d="M345,478 V496" pathLength="100" style="animation-delay:3.6s"/>
+<path class="ar " d="M460,533 H538" marker-end="url(#mn)"/><path class="fl " d="M460,533 H538" pathLength="100" style="animation-delay:4.0s"/>
+<path class="ar " d="M650,568 V620" marker-end="url(#mn)"/><path class="fl " d="M650,568 V620" pathLength="100" style="animation-delay:4.4s"/>
+<path class="ar " d="M650,442 V496" marker-end="url(#mn)"/><path class="fl " d="M650,442 V496" pathLength="100" style="animation-delay:4.8s"/>
+<path class="ar " d="M540,645 H462" marker-end="url(#mn)"/><path class="fl " d="M540,645 H462" pathLength="100" style="animation-delay:5.2s"/><text class="t el" x="500" y="636" style="text-anchor:middle">every save</text>
+<path class="ar fail" d="M460,672 H538" marker-end="url(#mf)"/><path class="fl fail" d="M460,672 H538" pathLength="100" style="animation-delay:5.6s"/><text class="t el ng" x="500" y="692" style="text-anchor:middle">blocked at once</text>
+<path class="ar " d="M650,692 V714" marker-end="url(#mn)"/><path class="fl " d="M650,692 V714" pathLength="100" style="animation-delay:6.0s"/>
+<path class="ar " d="M650,786 V808" marker-end="url(#mn)"/><path class="fl " d="M650,786 V808" pathLength="100" style="animation-delay:6.4s"/>
+<path class="ar " d="M760,834 H798" marker-end="url(#mn)"/><path class="fl " d="M760,834 H798" pathLength="100" style="animation-delay:6.8s"/>
+<path class="ar fail" d="M800,866 H762" marker-end="url(#mf)"/><path class="fl fail" d="M800,866 H762" pathLength="100" style="animation-delay:7.2s"/>
+<path class="ar " d="M650,880 V916" marker-end="url(#mn)"/><path class="fl " d="M650,880 V916" pathLength="100" style="animation-delay:7.6s"/>
+<path class="ar " d="M540,943 H462" marker-end="url(#mn)"/><path class="fl " d="M540,943 H462" pathLength="100" style="animation-delay:8.0s"/>
+<path class="ar pass" d="M460,972 H538" marker-end="url(#mp)"/><path class="fl pass" d="M460,972 H538" pathLength="100" style="animation-delay:8.4s"/><text class="t el ok" x="500" y="992" style="text-anchor:middle">must pass</text>
+<path class="ar " d="M650,988 V1010 H345 V1040" marker-end="url(#mn)"/><path class="fl " d="M650,988 V1010 H345 V1040" pathLength="100" style="animation-delay:8.8s"/>
+<path class="ar " d="M345,1112 V1130" marker-end="url(#mn)"/><path class="fl " d="M345,1112 V1130" pathLength="100" style="animation-delay:9.2s"/>
+<path class="ar " d="M345,1202 V1220" marker-end="url(#mn)"/><path class="fl " d="M345,1202 V1220" pathLength="100" style="animation-delay:9.6s"/>
+<path class="ar " d="M460,1254 H798" marker-end="url(#mn)"/><path class="fl " d="M460,1254 H798" pathLength="100" style="animation-delay:10.0s"/>
+<path class="ar fail" d="M830,1312 V1385 H462" marker-end="url(#mf)"/><path class="fl fail" d="M830,1312 V1385 H462" pathLength="100" style="animation-delay:10.4s"/><text class="t el ng" x="740" y="1378" style="text-anchor:middle">FAIL 1-4</text>
+<path class="ar fail" d="M230,1370 H212 V533 H228" marker-end="url(#mf)"/><path class="fl fail" d="M230,1370 H212 V533 H228" pathLength="100" style="animation-delay:10.8s"/>
+<path class="ar fail" d="M230,1405 H192" marker-end="url(#mf)"/><path class="fl fail" d="M230,1405 H192" pathLength="100" style="animation-delay:11.2s"/><text class="t el ng" x="211" y="1434" style="text-anchor:middle">5th</text>
+<path class="ar fail" d="M950,1312 V1454" marker-end="url(#mf)"/><path class="fl fail" d="M950,1312 V1454" pathLength="100" style="animation-delay:11.6s"/>
+<path class="ar pass" d="M870,1312 V1442 H345 V1454" marker-end="url(#mp)"/><path class="fl pass" d="M870,1312 V1442 H345 V1454" pathLength="100" style="animation-delay:12.0s"/><text class="t el ok" x="878" y="1340" style="text-anchor:start">PASS</text>
+<path class="ar " d="M460,1505 H538" marker-end="url(#mn)"/><path class="fl " d="M460,1505 H538" pathLength="100" style="animation-delay:12.4s"/>
+<path class="ar " d="M650,1540 V1564 H345 V1594" marker-end="url(#mn)"/><path class="fl " d="M650,1540 V1564 H345 V1594" pathLength="100" style="animation-delay:12.8s"/>
+<path class="ar " d="M230,1631 H192" marker-end="url(#mn)"/><path class="fl " d="M230,1631 H192" pathLength="100" style="animation-delay:13.2s"/>
+<path class="ar " d="M300,1666 V1735 H192" marker-end="url(#mn)"/><path class="fl " d="M300,1666 V1735 H192" pathLength="100" style="animation-delay:13.6s"/>
 <text class="t el ng" x="202" y="980" transform="rotate(-90 202 980)">new session (effort↑)</text>
 <text class="t el ng" x="885" y="918">↑ fix violations</text>
-<rect class="band" x="20" y="1812" width="960" height="48" rx="12"/><text class="t s" x="500" y="1842">Hardware guards — memory reservation · free disk · CPU worker cap · rendering on GPU only</text>
-<rect class="n hum" x="40" y="1878" width="22" height="16" rx="4"/><text class="t s" x="70" y="1891" style="text-anchor:start">Human decision</text>
-<rect class="n bread" x="280" y="1878" width="22" height="16" rx="4"/><text class="t s" x="310" y="1891" style="text-anchor:start">Harness &amp; commit</text>
-<rect class="n fill" x="520" y="1878" width="22" height="16" rx="4"/><text class="t s" x="550" y="1891" style="text-anchor:start">AI work</text>
-<rect class="n red" x="760" y="1878" width="22" height="16" rx="4"/><text class="t s" x="790" y="1891" style="text-anchor:start">Audit &amp; failure</text>
+</g>
+<rect class="band" x="20" y="2026" width="960" height="48" rx="12"/><text class="t s" x="500" y="2056">Hardware guards — memory reservation · free disk · CPU worker cap · rendering on GPU only</text>
+<rect class="n hum" x="40" y="2092" width="22" height="16" rx="4"/><text class="t s" x="70" y="2105" style="text-anchor:start">Human decision</text>
+<rect class="n bread" x="280" y="2092" width="22" height="16" rx="4"/><text class="t s" x="310" y="2105" style="text-anchor:start">Harness &amp; commit</text>
+<rect class="n fill" x="520" y="2092" width="22" height="16" rx="4"/><text class="t s" x="550" y="2105" style="text-anchor:start">AI work</text>
+<rect class="n red" x="760" y="2092" width="22" height="16" rx="4"/><text class="t s" x="790" y="2105" style="text-anchor:start">Audit &amp; failure</text>
 </svg>
