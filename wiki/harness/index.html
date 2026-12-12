@@ -16,13 +16,13 @@
 <meta property="og:image" content="https://turbowork.kr/assets/turbowork-hero.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="../../wiki/wiki.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "레드 샌드위치 하네스", "dateModified": "2026-11-20", "inLanguage": "ko", "author": {"@type": "Organization", "name": "Turbowork"}, "publisher": {"@type": "Organization", "name": "Turbowork"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "레드 샌드위치 하네스", "dateModified": "2026-12-12", "inLanguage": "ko", "author": {"@type": "Organization", "name": "Turbowork"}, "publisher": {"@type": "Organization", "name": "Turbowork"}}</script>
 </head>
 <body>
 <div class="topbar"><div class="in"><b>터보워크 위키</b><a href="../../wiki/">터보워크</a><a href="../../wiki/harness/">하네스</a><a href="../../wiki/kaggle/">Kaggle</a><a href="../../wiki/projects/">제품·공모전</a><a href="../../resume/">대표 이력서</a><a href="../../">English</a></div></div>
 <div class="page"><article>
 <h1 class="title">레드 샌드위치 하네스</h1>
-<div class="sub">최근 수정 시각: 2026-12-02 · 이 문서는 터보워크가 직접 쓴 공식 문서이며, 숫자는 내부 작업 기록에서 옮겼다.</div>
+<div class="sub">최근 수정 시각: 2026-12-12 · 이 문서는 터보워크가 직접 쓴 공식 문서이며, 숫자는 내부 작업 기록에서 옮겼다.</div>
 <div class="cat"><b>분류</b> 터보워크 · 소프트웨어 개발 방법론 · AI 코딩 에이전트 · 소프트웨어 품질</div>
 <div class="notice">상위 문서: <a href="../">터보워크</a></div>
 
@@ -107,7 +107,7 @@
 <p>11월 14일 저녁에는 v6.6.1에서 v6.6.7까지 <b>하루에 7판</b>을 냈다. 목표는 "검수한 코드 = 커밋하는 코드"를 증명하는 것이었다. 커밋할 파일 묶음(git 트리)을 먼저 고정하고, 검수 기록에 그 트리 ID를 묶고, 그 트리 그대로 커밋한다. 그 사이에 파일이 한 글자라도 바뀌면 커밋하지 않고 멈춘다. 같은 날 셀프테스트는 112건 모두 통과했다.</p>
 
 <h3 id="s3-6"><span class="n">3.6.</span>6막: PC가 멈출 때마다 장치가 하나씩</h3>
-<p>PC 한 대로 일하다 보니 하네스는 장비도 지켜야 했다. 장치마다 그 장치를 만든 사건이 있다(<a href="#s5">5절</a>). 하네스의 규칙 대부분은 이렇게 실제로 무언가가 깨진 뒤에 생겼다. 실패는 "실패 랙"에 <b>무엇이 · 어떤 환경에서 · 어디서 깨졌고 · 무엇으로 막는지</b> 4칸으로 적는다. 지금 공통 실패 랙에 586개 항목이 있다(2026.12.02).</p>
+<p>PC 한 대로 일하다 보니 하네스는 장비도 지켜야 했다. 장치마다 그 장치를 만든 사건이 있다(<a href="#s5">5절</a>). 하네스의 규칙 대부분은 이렇게 실제로 무언가가 깨진 뒤에 생겼다. 실패는 "실패 랙"에 <b>무엇이 · 어떤 환경에서 · 어디서 깨졌고 · 무엇으로 막는지</b> 4칸으로 적는다. 지금 공통 실패 랙에 749개 항목이 있다(2026.12.12).</p>
 
 <h2 id="s4"><span class="n">4.</span>지침서 버전 연표</h2>
 <table class="t">
@@ -238,7 +238,7 @@
 <span class="model">Claude Opus 5.5 · 무인 세션 (일부 Fable·Sonnet)</span>
 <p class="does">Step 하나만 맡아 만들고, 끝나면 바로 퇴근한다(세션 종료). 다음 Step은 새 사람이 받는다. 지금까지 515번 출근했다.</p>
 <div class="team">하위 에이전트 <b>185명</b> (143번 세션) · 리뷰어 133 · 심부름 34 · 비교 18</div>
-<div class="score"><div class="sl"><span>1회 통과율 (165 Step)</span><b>58.8%</b></div><div class="meter"><i style="width:58.8%"></i></div></div>
+<div class="score"><div class="sl"><span>1회 통과율 (243 Step)</span><b>42.4%</b></div><div class="meter"><i style="width:42.4%"></i></div></div>
 </div>
 <div class="card sub">
 <div class="who"><div class="av">🥗</div><div><div class="nm">루꼴라</div><div class="job">맛 평가 · 리뷰어 (하위)</div></div></div>
@@ -298,7 +298,7 @@
 <div class="who"><div class="av">⏲️</div><div><div class="nm">토스터</div><div class="job">주방 매니저 · 실행기</div></div></div>
 <span class="model">프로그램 · AI 아님</span>
 <p class="does">Step마다 새 조리사를 부르고, 검수관을 부르고, 검수한 그대로만 커밋한다. 판정은 토스터가 직접 받아 온 것만 믿는다.</p>
-<div class="team">조리사 호출 <b>515번</b> · 완료 Step 165개</div>
+<div class="team">조리사 호출 <b>515번</b> · 완료 Step 243개</div>
 <div class="score"><div class="sl"><span>완료 뒤 되돌린 Step</span><b>0개</b></div></div>
 </div>
 <div class="card">
@@ -346,7 +346,7 @@
 <tr><td>원자 교체 부하 시험</td><td>3경로 × 900회 쓰기, 남은 임시 파일 0, 재시도 읽기 오류 0</td></tr>
 <tr><td>검수 도구 단위 테스트</td><td>최종 검수 215개, 규약 검수 59개</td></tr>
 <tr><td>git 커밋</td><td>116개 (11.08~11.18)</td></tr>
-<tr><td>공통 실패 랙</td><td>586개 항목</td></tr>
+<tr><td>공통 실패 랙</td><td>749개 항목</td></tr>
 <tr><td>적용 프로젝트</td><td>23개</td></tr>
 <tr><td>실제 비용</td><td>구독료(Claude · ChatGPT)만. Step을 더 돌려도 추가 지출이 없다</td></tr>
 </table>

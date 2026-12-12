@@ -151,12 +151,12 @@ footer { margin:72px 0 0; padding:22px 0 40px; border-top:1px solid var(--line);
   <div class="cards why-cards">
     <div class="card"><h3>The builder never grades itself</h3><p>Every step gets two audits by a model from another vendor. The runner — not the coding agent — calls the final audit and keeps the verdict.</p></div>
     <div class="card"><h3>Ship exactly what passed</h3><p>Only the git tree that passed audit is committed. If one byte changes in between, nothing ships. After five failed audits, a leftover defect that doesn't block the program goes to a hard-problem shelf; one that does stops for a human.</p></div>
-    <div class="card"><h3>Mistakes don't repeat</h3><p>195 recorded failures, each written as trigger · environment · break point · guard. Every new session reads them before it starts.</p></div>
+    <div class="card"><h3>Mistakes don't repeat</h3><p>749 recorded failures (as of 12 Dec 2026), each written as trigger · environment · break point · guard. Every new session reads them before it starts.</p></div>
     <div class="card"><h3>Cheap to run</h3><p>About $0.57 per build session and $0.01 per rule audit, so every step can afford an independent review.</p></div>
   </div>
 
   <h2 style="margin-top:56px">A system that learns every day</h2>
-  <p>Every failure becomes a rule; every fix becomes a skill. 586 recorded failures and the approved skills are read by each new session —
+  <p>Every failure becomes a rule; every fix becomes a skill. 749 recorded failures and the approved skills are read by each new session —
     the system gets stricter every day. This memory now runs on a dedicated search server (Failure RAG · Success RAG), and the related records go into each step's first prompt.</p>
   <figure class="arch"><img src="../assets/learning-loop-en.svg" alt="Learning loop: an AI session builds a step; failures go to the failure rack, fixes that pass become skills; the next session reads both first. Both now run on a dedicated search server (Failure RAG and Success RAG) that every step reads first." loading="lazy">
     <figcaption>Red: failures · green: fixes that passed · orange: the loop every new session runs · blue: dedicated search server (live).</figcaption></figure>
@@ -237,7 +237,7 @@ footer { margin:72px 0 0; padding:22px 0 40px; border-top:1px solid var(--line);
     <div class="crew-lane fill">
       <div class="crew-tag"><b>Filling</b><span>code</span></div>
       <div class="crew-row">
-        <div class="crew-c"><i>🥪</i><div><b>Filling</b><small>Step builder · unattended Claude</small><p>Builds exactly one Step, then clocks out. 515 shifts so far.</p><span>185 sub-agents</span><em>First-try pass 58.8%</em><u class="g" style="--w:58.8%"></u></div></div>
+        <div class="crew-c"><i>🥪</i><div><b>Filling</b><small>Step builder · unattended Claude</small><p>Builds exactly one Step, then clocks out. 515 shifts so far.</p><span>185 sub-agents</span><em>First-try pass 42.4%</em><u class="g" style="--w:42.4%"></u></div></div>
         <div class="crew-c sub"><i>🥗</i><div><b>Arugula</b><small>Reviewer · read-only</small><p>Tastes each Step before audit and flags gaps and bugs.</p><span>133 runs</span><em>Its Steps pass 35.5%</em><u class="g" style="--w:35.5%"></u></div></div>
         <div class="crew-c sub"><i>🥑</i><div><b>Avocado</b><small>Comparer · read-only</small><p>Lays output beside the reference and hunts for differences.</p><span>18 runs</span><em>Measuring</em></div></div>
         <div class="crew-c"><i>🥒</i><div><b>Pickle</b><small>Hooks · not an AI</small><p>Measures size and complexity on every save; blocks on the spot.</p><span>22 rules</span><em>Not logged</em></div></div>
@@ -254,7 +254,7 @@ footer { margin:72px 0 0; padding:22px 0 40px; border-top:1px solid var(--line);
     <div class="crew-lane bot">
       <div class="crew-tag"><b>Bottom bread</b><span>isolation</span></div>
       <div class="crew-row">
-        <div class="crew-c"><i>⏲️</i><div><b>Toaster</b><small>Runner · not an AI</small><p>Starts each session, calls the auditors, commits only the audited tree.</p><span>165 Steps done</span><em>0 rolled back</em></div></div>
+        <div class="crew-c"><i>⏲️</i><div><b>Toaster</b><small>Runner · not an AI</small><p>Starts each session, calls the auditors, commits only the audited tree.</p><span>243 Steps done</span><em>0 rolled back</em></div></div>
         <div class="crew-c"><i>🍄</i><div><b>Truffle</b><small>Finale chef · top model, max effort</small><p>Two last passes over the hard-problem shelf at project end.</p><span>5 waiting</span><em>Not yet deployed</em></div></div>
         <div class="crew-c soon"><i>🌿</i><div><b>Parsley</b><small>Defect analyst · joins in v6.6.9</small><p>Bundles leftover minor defects and pins them to a later Step.</p><em>Onboarding</em></div></div>
       </div>
