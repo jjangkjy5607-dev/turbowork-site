@@ -6,7 +6,7 @@
   const lines = [...box.querySelectorAll(".rp-log li")];
   const badge = box.querySelector(".rp-badge");
   const beam = box.querySelector(".rp-beam");
-  const words = ["BUILDING", "AUDIT: FAIL", "PATCHING", "AUDIT: PASS", "COMMITTED"];
+  const words = box.dataset.words ? box.dataset.words.split("|") : ["BUILDING", "AUDIT: FAIL", "PATCHING", "AUDIT: PASS", "COMMITTED"];
   const hold = [1700, 2300, 1700, 2000, 3000]; // rate-limit: 장면마다 머무는 시간(ms), 한 바퀴 약 10.7초
   const show = (p) => {
     if (p === 0) { box.classList.add("rp-reset"); requestAnimationFrame(() => requestAnimationFrame(() => box.classList.remove("rp-reset"))); } // 한 바퀴가 끝나면 거꾸로 감기 없이 처음 장면으로 바로 넘어간다

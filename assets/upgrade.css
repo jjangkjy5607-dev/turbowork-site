@@ -81,3 +81,19 @@ footer { border-top:1px solid var(--stroke); }
   .card:hover, .stat:hover, .stack > div:hover, .layer:hover { transform:none; }
 }
 @media (max-width:760px) { body::before { width:520px; height:520px; } body::after { width:480px; height:480px; } .flow::after { display:none; } }
+/* 언어 전환 (한국어 기본 · /en/ 영문) */
+header.top .lang { display:flex; align-items:center; gap:2px; margin-left:18px; padding:3px; border:1px solid var(--line); border-radius:999px; background:rgba(18,24,34,.7); flex:none; }
+header.top .lang svg { width:16px; height:16px; margin:0 4px 0 6px; fill:none; stroke:var(--muted); stroke-width:1.6; }
+header.top .lang a { color:var(--muted); text-decoration:none; font-size:13px; font-weight:600; padding:4px 11px; border-radius:999px; line-height:1.4; transition:color .2s,background .2s; }
+header.top .lang a:hover { color:var(--fg); }
+header.top .lang a[aria-current] { color:#140c08; background:linear-gradient(90deg,var(--a),var(--b)); }
+header.top .lang a::after { display:none; }
+header.top nav { margin-left:auto; }
+@media (max-width:760px) { header.top b { order:1; } header.top .lang { order:2; margin-left:auto; } header.top nav { order:3; margin-left:0; } }
+html[lang="ko"] body { word-break:keep-all; }
+html[lang="ko"] .hero h1 { letter-spacing:-.03em; line-height:1.18; }
+/* 한국어: 고정폭 글꼴은 한글 자간이 벌어져 보여서 본문 글꼴로 바꾼다 */
+html[lang="ko"] .rp-log, html[lang="ko"] .rp-badge { font-family:"Pretendard","Segoe UI Variable Text","Segoe UI","Malgun Gothic",system-ui,sans-serif; letter-spacing:0; }
+html[lang="ko"] .rp-log { font-size:13.5px; }
+html[lang="ko"] .rp-badge { font-size:13px; }
+html[lang="ko"] .eyebrow { letter-spacing:0; }
