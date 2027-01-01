@@ -1,15 +1,17 @@
 <!doctype html>
-<html lang="en">
+<html lang="ko">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Inside the AI Factory · Red-Sandwich Harness · Turbowork</title>
-<meta name="description" content="Turbowork (TJ Soft, South Korea) builds AI tools for sellers and creators through the Red-Sandwich Harness: a deterministic, audit-gated AI development pipeline. Portfolio, tech stack and contests.">
+<title>AI 공장의 안쪽 · 레드샌드위치 하네스 · 터보워크</title>
+<meta name="description" content="터보워크(티제이소프트)는 판매자와 크리에이터를 위한 AI 도구를 레드샌드위치 하네스로 만듭니다. 검수를 통과해야만 넘어가는 AI 개발 공정입니다. 만든 것, 기술 구성, 공모전 출품작을 소개합니다.">
 <meta property="og:type" content="website">
 <link rel="canonical" href="https://turbowork.kr/harness/">
+<link rel="alternate" hreflang="ko" href="https://turbowork.kr/harness/">
+<link rel="alternate" hreflang="en" href="https://turbowork.kr/en/harness/">
 <meta property="og:url" content="https://turbowork.kr/harness/">
-<meta property="og:title" content="Turbowork · Red-Sandwich Harness & AI-built tools">
-<meta property="og:description" content="AI tools built through a pipeline that does not trust the AI: locked specs, hard code limits and an independent red-team auditor. Portfolio, tech stack and contests.">
+<meta property="og:title" content="터보워크 · 레드샌드위치 하네스와 AI로 만든 도구들">
+<meta property="og:description" content="AI를 믿지 않는 공정으로 만든 AI 도구. 고정된 명세, 코드 크기 상한, 독립된 레드팀 검수관이 출시를 정합니다. 만든 것, 기술 구성, 공모전 출품작을 소개합니다.">
 <meta property="og:image" content="https://turbowork.kr/assets/turbowork-hero.jpg">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="720">
@@ -114,8 +116,8 @@ footer { margin:72px 0 0; padding:22px 0 40px; border-top:1px solid var(--line);
 .kitcta a:focus-visible { outline:3px solid var(--fg); outline-offset:3px; }
 .kitcta span { font-size:13px; color:var(--muted); border:1px solid var(--line); border-radius:99px; padding:3px 12px; }
 </style>
-<link rel="stylesheet" href="../assets/upgrade.css">
-<link rel="stylesheet" href="../assets/pipeline-motion.css">
+<link rel="stylesheet" href="/assets/upgrade.css">
+<link rel="stylesheet" href="/assets/pipeline-motion.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Turbowork", "alternateName": ["터보워크", "티제이소프트", "TJ Soft"], "url": "https://turbowork.kr/", "logo": "https://turbowork.kr/assets/icon.png", "foundingDate": "2026-09-30", "founder": {"@type": "Person", "name": "Taejin Eom", "alternateName": "엄태진"}, "address": {"@type": "PostalAddress", "addressLocality": "Daejeon", "addressCountry": "KR"}, "sameAs": ["https://www.linkedin.com/in/taejin-eom-594b6244b/", "https://github.com/jjangkjy5607-dev/red-sandwich-harness", "https://turboworkai.gumroad.com/l/sandwich-workflow-kit"], "description": "Turbowork (TJ Soft) is a one-founder AI software company in Daejeon, South Korea, building AI tools through the Red-Sandwich Harness, an audit-gated AI development pipeline.", "email": "contact@turbowork.kr"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Turbowork", "alternateName": ["터보워크", "TJ Soft"], "url": "https://turbowork.kr/"}</script>
 
@@ -125,243 +127,243 @@ footer { margin:72px 0 0; padding:22px 0 40px; border-top:1px solid var(--line);
 </head>
 <body>
 <div class="wrap">
-<header class="top"><b><a href="../" style="color:inherit;text-decoration:none">Turbowork</a></b><nav><a href="#why">Why</a><a href="#harness">Harness</a><a href="#stack">Stack</a><a href="#cloud">Cloud</a><a href="#portfolio">Portfolio</a><a href="#contact">Contact</a><a href="../team/">AI Team</a><a href="../brain/">Turbo Brain</a><a href="../resume/en/">Resume</a><a href="../wiki/">위키(한국어)</a></nav></header>
+<header class="top"><b><a href="/" style="color:inherit;text-decoration:none">터보워크</a></b><nav><a href="#why">만든 이유</a><a href="#harness">하네스</a><a href="#stack">기술 구성</a><a href="#cloud">클라우드</a><a href="#portfolio">포트폴리오</a><a href="#contact">문의</a><a href="/team/">AI 팀</a><a href="/brain/">터보 브레인</a><a href="/resume/">이력서</a><a href="/wiki/">위키</a></nav></header>
 
-<p class="note" style="margin:0 0 14px">Internal methodology page. For forward-deployed engagements, see <a href="../">turbowork.kr</a>.</p>
+<p class="note" style="margin:0 0 14px">내부 방법론을 소개하는 쪽입니다. 현장 파견형 협업은 <a href="/">turbowork.kr</a>에서 안내합니다.</p>
 <div class="hero">
-  <video autoplay muted loop playsinline controls preload="metadata" poster="../assets/turbowork-hero.jpg" aria-label="Red-Sandwich Harness and Turbowork portfolio motion overview">
-    <source src="../assets/turbowork-hero.mp4" type="video/mp4">
+  <video autoplay muted loop playsinline controls preload="metadata" poster="/assets/turbowork-hero.jpg" aria-label="레드샌드위치 하네스와 터보워크 포트폴리오 소개 영상">
+    <source src="/assets/turbowork-hero.mp4" type="video/mp4">
   </video>
-  <h1>We build AI tools through a pipeline that <span class="grad">does not trust the AI.</span></h1>
-  <p class="lead">Turbowork is a one-founder software company in South Korea. Every product — desktop tools for sellers and creators,
-    games, contest entries — is written by AI coding agents inside the Red-Sandwich Harness, where locked specs, hard code limits
-    and an independent red-team auditor decide what ships.</p>
-  <p class="kitcta"><a class="go" href="https://turboworkai.gumroad.com/l/sandwich-workflow-kit?utm_source=turbowork&amp;utm_medium=site&amp;utm_campaign=kit_free" target="_blank" rel="noopener">Get the Sandwich Workflow Kit →</a><span>Paid kit coming soon</span></p>
+  <h1>우리는 <span class="grad">AI를 믿지 않는 공정</span>으로 AI 도구를 만듭니다.</h1>
+  <p class="lead">터보워크는 대표 한 명이 운영하는 한국의 소프트웨어 회사입니다. 판매자·크리에이터용 데스크톱 도구, 게임, 공모전 출품작까지
+    모든 제품은 레드샌드위치 하네스(Red-Sandwich Harness) 안에서 AI 코딩 에이전트가 작성합니다. 무엇을 내보낼지는 고정된 명세,
+    코드 크기 상한, 독립된 레드팀 검수관이 정합니다.</p>
+  <p class="kitcta"><a class="go" href="https://turboworkai.gumroad.com/l/sandwich-workflow-kit?utm_source=turbowork&amp;utm_medium=site&amp;utm_campaign=kit_free" target="_blank" rel="noopener">샌드위치 워크플로 키트 받기 →</a><span>유료 키트 준비 중</span></p>
   <ul class="facts">
-    <li><b>TJ Soft</b> (티제이소프트) · trade name Turbowork</li>
-    <li>Business reg. <b>208-08-97463</b></li>
-    <li>Daejeon, Republic of Korea · opened Sept 30, 2026</li>
-    <li><b>NVIDIA Inception</b> member</li>
-    <li>Founder: Taejin Eom</li>
+    <li><b>티제이소프트</b> · 상호 터보워크</li>
+    <li>사업자등록번호 <b>208-08-97463</b></li>
+    <li>대전광역시 · 2026년 9월 30일 개업</li>
+    <li><b>NVIDIA Inception</b> 회원사</li>
+    <li>대표 엄태진</li>
   </ul>
 </div>
 
 <section id="why">
-  <h2>Why we built it</h2>
-  <p>AI coding agents now write most of our code — and they say "done" when it isn't: tests skipped, gaps left silent, the spec quietly changed.
-    When nobody can tell which parts were really checked, a company can't ship agent-written code. We hit this ourselves on Jul 3, 2026,
-    when an agent overwrote a working screen and reported the fix complete. The harness started that day.</p>
-  <p class="why-claim">AI coding stops being a chat you trust and becomes a production line you can audit.</p>
+  <h2>왜 만들었나</h2>
+  <p>이제 코드 대부분은 AI 코딩 에이전트가 씁니다. 그런데 에이전트는 끝나지 않은 일도 "완료"라고 말합니다. 시험을 건너뛰고, 빠진 곳을 말하지 않고, 명세를 슬쩍 바꿉니다.
+    어디까지 실제로 확인했는지 아무도 모르면 회사는 에이전트가 쓴 코드를 내보낼 수 없습니다. 저희도 2026년 7월 3일에 직접 겪었습니다.
+    에이전트가 잘 돌던 화면을 덮어쓰고 고쳤다고 보고한 날, 하네스를 만들기 시작했습니다.</p>
+  <p class="why-claim">AI 코딩을 믿고 맡기는 대화에서, 검수할 수 있는 생산 라인으로 바꿉니다.</p>
   <div class="cards why-cards">
-    <div class="card"><h3>The builder never grades itself</h3><p>Every step gets two audits by a model from another vendor. The runner — not the coding agent — calls the final audit and keeps the verdict.</p></div>
-    <div class="card"><h3>Ship exactly what passed</h3><p>Only the git tree that passed audit is committed. If one byte changes in between, nothing ships. After five failed audits, a leftover defect that doesn't block the program goes to a hard-problem shelf; one that does stops for a human.</p></div>
-    <div class="card"><h3>Mistakes don't repeat</h3><p>749 recorded failures (as of 12 Dec 2026), each written as trigger · environment · break point · guard. Every new session reads them before it starts.</p></div>
-    <div class="card"><h3>Cheap to run</h3><p>About $0.57 per build session and $0.01 per rule audit, so every step can afford an independent review.</p></div>
+    <div class="card"><h3>만든 쪽이 스스로 채점하지 않습니다</h3><p>단계마다 다른 회사 모델이 두 번 검수합니다. 최종 검수는 코딩 에이전트가 아니라 실행기가 부르고, 판정도 실행기가 보관합니다.</p></div>
+    <div class="card"><h3>통과한 것만 그대로 내보냅니다</h3><p>검수를 통과한 git 트리만 커밋합니다. 그 사이 1바이트라도 바뀌면 아무것도 나가지 않습니다. 검수에서 다섯 번 떨어지면, 프로그램을 막지 않는 결함은 어려운 문제 보관소로 옮기고 막는 결함이면 사람이 볼 때까지 멈춥니다.</p></div>
+    <div class="card"><h3>같은 실수를 되풀이하지 않습니다</h3><p>기록된 실패 749건(2026년 12월 12일 기준)을 계기 · 환경 · 깨진 지점 · 막는 장치로 적어 둡니다. 새 세션은 시작하기 전에 모두 읽습니다.</p></div>
+    <div class="card"><h3>돌리는 비용이 낮습니다</h3><p>제작 세션 한 번에 약 0.57달러, 규약 검수 한 번에 0.01달러라서 단계마다 독립 검수를 붙일 수 있습니다.</p></div>
   </div>
 
-  <h2 style="margin-top:56px">A system that learns every day</h2>
-  <p>Every failure becomes a rule; every fix becomes a skill. 749 recorded failures and the approved skills are read by each new session —
-    the system gets stricter every day. This memory now runs on a dedicated search server (Failure RAG · Success RAG), and the related records go into each step's first prompt.</p>
-  <figure class="arch"><img src="../assets/learning-loop-en.svg" alt="Learning loop: an AI session builds a step; failures go to the failure rack, fixes that pass become skills; the next session reads both first. Both now run on a dedicated search server (Failure RAG and Success RAG) that every step reads first." loading="lazy">
-    <figcaption>Red: failures · green: fixes that passed · orange: the loop every new session runs · blue: dedicated search server (live).</figcaption></figure>
+  <h2 style="margin-top:56px">날마다 배우는 시스템</h2>
+  <p>실패는 규칙이 되고, 고친 방법은 스킬이 됩니다. 기록된 실패 749건과 승인된 스킬을 새 세션마다 먼저 읽으니
+    시스템은 날마다 더 엄격해집니다. 이 기억은 이제 전용 검색 서버(실패 RAG · 성공 RAG)에서 돌고, 관련 기록이 단계마다 첫 지시문에 들어갑니다.</p>
+  <figure class="arch"><img src="/assets/learning-loop-ko.svg" alt="학습 고리: AI 세션이 단계를 만들고, 실패는 실패 랙으로, 통과한 수정은 스킬로 갑니다. 다음 세션은 둘을 먼저 읽습니다. 지금은 둘 다 전용 검색 서버(실패 RAG와 성공 RAG)에서 돌며, 모든 단계가 먼저 읽습니다." loading="lazy">
+    <figcaption>빨강: 실패 · 초록: 통과한 수정 · 주황: 새 세션마다 도는 고리 · 파랑: 전용 검색 서버(운영 중).</figcaption></figure>
 
-  <h2 style="margin-top:56px">What it built in its first seven weeks</h2>
-  <p>One founder, one main PC and a home RAG server, from incorporation on Sept 30, 2026. Every item is on a card in the <a href="#portfolio">portfolio</a> with its own run-log numbers.</p>
+  <h2 style="margin-top:56px">첫 7주 동안 만든 것</h2>
+  <p>2026년 9월 30일 개업 뒤 대표 한 명, 메인 PC 한 대, 집에 둔 RAG 서버로 만들었습니다. 모든 항목은 <a href="#portfolio">포트폴리오</a> 카드에 실행 기록 숫자와 함께 있습니다.</p>
   <div class="stats">
-    <div class="stat"><b>20</b><span>projects run through the harness</span></div>
-    <div class="stat"><b>10,000+</b><span>automated tests across the portfolio (10,185 on the cards below)</span></div>
-    <div class="stat"><b>4</b><span>desktop tools shipped — two on sale on Kmong, an installer and a portable app</span></div>
-    <div class="stat"><b>2</b><span>contest entries: SK AI Hackathon and a Hyundai Motor Group in-vehicle app</span></div>
+    <div class="stat"><b>20</b><span>하네스로 진행한 프로젝트</span></div>
+    <div class="stat"><b>10,000+</b><span>포트폴리오 전체 자동 시험(아래 카드 합계 10,185)</span></div>
+    <div class="stat"><b>4</b><span>출시한 데스크톱 도구(크몽 판매 2종, 설치판 1종, 실행판 1종)</span></div>
+    <div class="stat"><b>2</b><span>공모전 출품작: SK AI 해커톤, 현대자동차그룹 차량용 앱</span></div>
   </div>
-  <p class="why-range">Range so far: desktop apps · web services · Android and Android Automotive · ML competitions · 3D asset pipelines · AI video · automation for a live cross-border store.</p>
+  <p class="why-range">지금까지 만든 범위: 데스크톱 앱 · 웹 서비스 · 안드로이드와 안드로이드 오토모티브 · 머신러닝 대회 · 3D 에셋 공정 · AI 영상 · 운영 중인 해외구매대행 매장 자동화.</p>
 
-  <h2 style="margin-top:56px">Work with us</h2>
-  <p>Hand us an internal tool or an automation. You get working software <b>plus the evidence</b>: the locked spec, the audit verdict for every step,
-    and a commit history in which each step passed review.</p>
+  <h2 style="margin-top:56px">함께 일하기</h2>
+  <p>사내 도구나 자동화를 맡겨 주세요. 돌아가는 소프트웨어와 <b>그 근거</b>를 함께 드립니다. 고정된 명세, 단계마다의 검수 판정,
+    단계마다 검수를 통과한 커밋 기록입니다.</p>
   <div class="cards">
-    <div class="card"><h3>Good fit</h3><p>Internal tools, data and automation pipelines, desktop utilities, AI media tooling — on-device first, no file uploads unless the job needs them.</p></div>
-    <div class="card"><h3>What you receive</h3><p>Source code · spec and step plan · test suite · audit records per step · a handoff note for your team.</p></div>
-    <div class="card"><h3>Partners</h3><p>We are an NVIDIA Inception member. Cloud GPU credits and partner programs go straight into the limit described under <a href="#cloud">Cloud</a>.</p></div>
+    <div class="card"><h3>잘 맞는 일</h3><p>사내 도구, 데이터·자동화 공정, 데스크톱 유틸리티, AI 미디어 도구. PC 안에서 처리하는 것을 먼저 고려하고, 꼭 필요할 때만 파일을 올립니다.</p></div>
+    <div class="card"><h3>받으시는 것</h3><p>소스 코드 · 명세와 단계 계획 · 시험 묶음 · 단계별 검수 기록 · 인수인계 문서</p></div>
+    <div class="card"><h3>파트너</h3><p>터보워크는 NVIDIA Inception 회원사입니다. 클라우드 GPU 크레딧과 지원 프로그램은 <a href="#cloud">클라우드</a>에 적은 한계를 푸는 데 바로 씁니다.</p></div>
   </div>
-  <p class="why-cta"><a class="why-btn" href="mailto:contact@turbowork.kr?subject=Project%20inquiry">Discuss a project → contact@turbowork.kr</a></p>
-  <p class="note">Audits are a strong filter, not a proof: re-running a passed audit still raised new points in about 20% of cases. See the <a href="../wiki/harness/">harness wiki</a> for limits.</p>
+  <p class="why-cta"><a class="why-btn" href="mailto:contact@turbowork.kr?subject=Project%20inquiry">프로젝트 문의 → contact@turbowork.kr</a></p>
+  <p class="note">검수는 강한 거름망이지 증명이 아닙니다. 통과한 검수를 다시 돌리면 약 20%에서 새 지적이 나왔습니다. 한계는 <a href="/wiki/harness/">하네스 위키</a>에 적어 두었습니다.</p>
 </section>
 
 <section id="harness">
-  <h2>Red-Sandwich Harness</h2>
-  <p>Our core method, published as an open specification on
-    <a href="https://github.com/jjangkjy5607-dev/red-sandwich-harness" target="_blank" rel="noopener">GitHub</a>.
-    AI-generated code can pass a happy-path example while missing edge cases or drifting from the agreed spec.
-    The harness wraps every build step between two deterministic gates and lets an adversarial reviewer attack it.</p>
+  <h2>레드샌드위치 하네스</h2>
+  <p>터보워크의 핵심 방법으로,
+    <a href="https://github.com/jjangkjy5607-dev/red-sandwich-harness" target="_blank" rel="noopener">GitHub</a>에 공개 명세로 올려 두었습니다.
+    AI가 쓴 코드는 정상적인 예시는 통과해도 경계 상황을 놓치거나 합의한 명세에서 벗어나기 쉽습니다.
+    하네스는 모든 제작 단계를 결정적 관문 두 개 사이에 끼우고, 공격적인 검수관이 그 결과를 파고들게 합니다.</p>
   <div class="sandwich">
-    <div class="layers" aria-label="Three layers of the sandwich">
-      <div class="layer"><small>Top bread</small><strong>Spec-Lock TDD Gate</strong><span>Input/output contracts are fixed before implementation; execution is blocked when they fail.</span></div>
-      <div class="layer fill"><small>Filling</small><strong>AST Pure Units</strong><span>≤ 35 logic lines per function, ≤ 200 lines per file, cyclomatic complexity ≤ 5 — checked on every edit.</span></div>
-      <div class="layer"><small>Bottom bread</small><strong>Strict Isolation</strong><span>Fresh state per fold and per step; only the exact tree that passed audit is committed.</span></div>
+    <div class="layers" aria-label="샌드위치의 세 층">
+      <div class="layer"><small>위 빵</small><strong>명세 고정 TDD 관문</strong><span>구현 전에 입력·출력 약속을 고정하고, 어기면 실행을 막습니다.</span></div>
+      <div class="layer fill"><small>속</small><strong>AST 순수 단위</strong><span>함수당 로직 35줄 이하, 파일당 200줄 이하, 순환 복잡도 5 이하를 저장할 때마다 검사합니다.</span></div>
+      <div class="layer"><small>아래 빵</small><strong>엄격한 격리</strong><span>묶음마다, 단계마다 새 상태로 시작하고, 검수를 통과한 바로 그 트리만 커밋합니다.</span></div>
       <div class="scan" aria-hidden="true"></div>
     </div>
     <div class="auditor">
-      <small>Red-Team Auditor</small>
-      <h3>An independent model attacks the implementation with concrete counterexamples.</h3>
-      <p>Missing values, extreme inputs, shape mismatches and leakage paths. Each finding is reproduced locally, then locked in as a test.</p>
-      <p>Only an explicit PASS from the executable gates admits the next stage — never the coding agent's own report.</p>
+      <small>레드팀 검수관</small>
+      <h3>독립된 모델이 구체적인 반례로 구현을 공격합니다.</h3>
+      <p>빠진 값, 극단적인 입력, 모양이 안 맞는 자료, 정보가 새는 길을 찾습니다. 지적은 하나하나 직접 재현한 뒤 시험으로 고정합니다.</p>
+      <p>다음 단계로는 실행 가능한 관문이 분명히 PASS를 줄 때만 넘어갑니다. 코딩 에이전트의 자기 보고로는 넘어가지 않습니다.</p>
     </div>
   </div>
 
-  <h2 style="margin-top:56px">Grown into the v6.6 deterministic harness</h2>
-  <p>The sandwich now runs unattended across all our projects: one step per AI session, two separate audits, automatic retries.</p>
+  <h2 style="margin-top:56px">v6.6 결정적 하네스로 자라기까지</h2>
+  <p>지금 샌드위치는 모든 프로젝트에서 사람 없이 돕니다. AI 세션 하나가 단계 하나를 맡고, 검수는 두 번 따로, 재시도는 자동입니다.</p>
   <ol class="flow">
-    <li>Spec &amp; plan map</li><li>Build (Claude Code)</li><li>Lint gate (AST hooks)</li>
-    <li class="audit">Rule audit (GPT)</li><li class="audit">Final audit (GPT)</li><li>Commit audited tree</li>
+    <li>명세와 계획 대조표</li><li>제작(Claude Code)</li><li>린트 관문(AST 훅)</li>
+    <li class="audit">규약 검수(GPT)</li><li class="audit">최종 검수(GPT)</li><li>검수한 트리 커밋</li>
   </ol>
-  <div class="pm" data-pipeline-motion data-lang="en">
-    <ol class="pm-steps" aria-label="How one step moves through the pipeline">
-      <li>Spec: inputs, outputs and acceptance tests are fixed before any code.</li>
-      <li>LLM session (Main): the Runner opens a fresh LLM session (Claude Code) and hands it the Step spec with related records from Failure RAG and the project's failure rack already in the prompt, from the first try; the session loads the skills it needs, and hooks check every save.</li>
-      <li>Sub-LLMs: the Main session can spawn helper LLMs in parallel (reviewer, comparer, worker). They only return results; PASS/FAIL comes from the Runner and the audit LLMs.</li>
-      <li>Machine checks: code size and complexity hooks run on every save.</li>
-      <li>Audit LLM · Rule (GPT, a different vendor): checks the diff against the written rules once per Step, after the session ends. It does not block: violations go to a rule ledger, and only the last Step fixes the ledger and must pass (up to 5 runs).</li>
-      <li>Audit request: the session only leaves a request file; the Runner reads it and calls the Audit LLM · Final (GPT, a different vendor).</li>
-      <li>FAIL: Final audit sorts findings into Blockers and non-blockers. Blockers come back all at once, go into Failure RAG, Effort rises one level (low → medium → high → xhigh) and a new session fixes them in one patch.</li>
-      <li>Known issues: non-blockers do not stop the Step; they wait in Known issues, and a Defect analyst (subagent) groups them and links them to a later Step that touches the same file.</li>
-      <li>PASS: only the audited tree is committed; some Steps also wait at the Human gate (Playtest) before the next Step starts.</li>
-      <li>Milestone: Final audit (full) checks the whole milestone and clears the remaining Known issues in one consolidated patch.</li>
+  <div class="pm" data-pipeline-motion data-lang="ko">
+    <ol class="pm-steps" aria-label="단계 하나가 공정을 지나는 순서">
+      <li>명세: 코드를 쓰기 전에 입력, 출력, 인수 시험을 고정합니다.</li>
+      <li>LLM 세션(메인): 실행기가 새 LLM 세션(Claude Code)을 열고, 실패 RAG와 프로젝트 실패 랙의 관련 기록을 첫 시도부터 지시문에 넣어 단계 명세를 건넵니다. 세션은 필요한 스킬을 불러오고, 훅이 저장할 때마다 검사합니다.</li>
+      <li>보조 LLM: 메인 세션은 보조 LLM(검토자, 비교자, 작업자)을 나란히 띄울 수 있습니다. 보조는 결과만 돌려주고, PASS/FAIL은 실행기와 검수 LLM이 정합니다.</li>
+      <li>기계 검사: 저장할 때마다 코드 크기·복잡도 훅이 돕니다.</li>
+      <li>검수 LLM · 규약(GPT, 다른 회사 모델): 세션이 끝난 뒤 단계마다 한 번, 바뀐 코드를 적어 둔 규칙과 대조합니다. 막지는 않습니다. 위반은 규약 장부에 쌓이고, 마지막 단계만 장부를 고쳐 통과해야 합니다(최대 5회).</li>
+      <li>검수 요청: 세션은 요청 파일만 남기고, 실행기가 그 파일을 읽어 검수 LLM · 최종(GPT, 다른 회사 모델)을 부릅니다.</li>
+      <li>FAIL: 최종 검수가 지적을 막는 결함과 막지 않는 결함으로 나눕니다. 막는 결함은 한꺼번에 돌아와 실패 RAG에 들어가고, 추론 등급이 한 칸 오른 뒤(low → medium → high → xhigh) 새 세션이 한 번의 패치로 고칩니다.</li>
+      <li>알려진 문제: 막지 않는 결함은 단계를 멈추지 않습니다. 알려진 문제 목록에서 기다리고, 결함 분석가(보조 에이전트)가 묶어서 같은 파일을 건드리는 뒤 단계에 연결합니다.</li>
+      <li>PASS: 검수한 트리만 커밋합니다. 어떤 단계는 다음 단계 전에 사람 확인 관문(플레이테스트)에서 기다립니다.</li>
+      <li>마일스톤: 최종 검수(전체)가 마일스톤 전체를 보고, 남은 알려진 문제를 통합 패치 한 번으로 정리합니다.</li>
     </ol>
   </div>
   <div class="crew" aria-labelledby="crew-h">
-    <h3 id="crew-h">Meet the crew</h3>
-    <p class="crew-lead">Every role in the pipeline, named after a sandwich ingredient. Dashed cards are helper sub-agents. Green bar: how often a builder passes on the first try. Orange bar: how often an auditor lets work through — shorter means stricter. Counts from our own run logs, as of 20 Nov 2026.</p>
+    <h3 id="crew-h">함께 일하는 팀</h3>
+    <p class="crew-lead">공정의 역할마다 샌드위치 재료 이름을 붙였습니다. 점선 카드는 보조 에이전트입니다. 초록 막대는 만드는 쪽이 한 번에 통과하는 비율, 주황 막대는 검수관이 통과시키는 비율입니다(짧을수록 엄격). 숫자는 2026년 11월 20일 기준 자체 실행 기록입니다.</p>
     <div class="crew-lane top">
-      <div class="crew-tag"><b>Top bread</b><span>spec</span></div>
+      <div class="crew-tag"><b>위 빵</b><span>명세</span></div>
       <div class="crew-row">
-        <div class="crew-c"><i>👑</i><div><b>Owner</b><small>Human · founder</small><p>Decides what to build; approves at playtest gates. Payments, deletes and deploys are human-only.</p><em>Final say</em></div></div>
-        <div class="crew-c"><i>🥖</i><div><b>Bread</b><small>Main builder · Claude Opus 5.5</small><p>Turns plans into Step specs and maintains the harness itself.</p><span>54 sub-agents</span><em>Self-tests 213 · 0 failed</em><u class="g" style="--w:100%"></u></div></div>
+        <div class="crew-c"><i>👑</i><div><b>대표</b><small>사람 · 창업자</small><p>무엇을 만들지 정하고 플레이테스트 관문에서 승인합니다. 결제·삭제·배포는 사람만 합니다.</p><em>최종 결정</em></div></div>
+        <div class="crew-c"><i>🥖</i><div><b>빵</b><small>메인 빌더 · Claude Opus 5.5</small><p>계획을 단계 명세로 바꾸고 하네스 자체를 관리합니다.</p><span>보조 에이전트 54개</span><em>자체 시험 213 · 실패 0</em><u class="g" style="--w:100%"></u></div></div>
       </div>
     </div>
     <div class="crew-lane fill">
-      <div class="crew-tag"><b>Filling</b><span>code</span></div>
+      <div class="crew-tag"><b>속</b><span>코드</span></div>
       <div class="crew-row">
-        <div class="crew-c"><i>🥪</i><div><b>Filling</b><small>Step builder · unattended Claude</small><p>Builds exactly one Step, then clocks out. 515 shifts so far.</p><span>185 sub-agents</span><em>First-try pass 42.4%</em><u class="g" style="--w:42.4%"></u></div></div>
-        <div class="crew-c sub"><i>🥗</i><div><b>Arugula</b><small>Reviewer · read-only</small><p>Tastes each Step before audit and flags gaps and bugs.</p><span>133 runs</span><em>Its Steps pass 35.5%</em><u class="g" style="--w:35.5%"></u></div></div>
-        <div class="crew-c sub"><i>🥑</i><div><b>Avocado</b><small>Comparer · read-only</small><p>Lays output beside the reference and hunts for differences.</p><span>18 runs</span><em>Measuring</em></div></div>
-        <div class="crew-c"><i>🥒</i><div><b>Pickle</b><small>Hooks · not an AI</small><p>Measures size and complexity on every save; blocks on the spot.</p><span>22 rules</span><em>Not logged</em></div></div>
-        <div class="crew-c"><i>🧀</i><div><b>Cheese</b><small>Librarian · Failure &amp; Skill RAG</small><p>Hands over the 5 most relevant past failures and fixes before work starts.</p><span>629 + 91 records</span><em>Recall@5 66.7%</em><u class="g" style="--w:66.7%"></u></div></div>
+        <div class="crew-c"><i>🥪</i><div><b>속</b><small>단계 제작자 · 무인 Claude</small><p>단계 하나만 만들고 퇴근합니다. 지금까지 515번 출근했습니다.</p><span>보조 에이전트 185개</span><em>한 번에 통과 42.4%</em><u class="g" style="--w:42.4%"></u></div></div>
+        <div class="crew-c sub"><i>🥗</i><div><b>루콜라</b><small>검토자 · 읽기 전용</small><p>검수 전에 단계마다 맛을 보고 빈틈과 버그를 짚습니다.</p><span>133회 실행</span><em>맡은 단계 통과 35.5%</em><u class="g" style="--w:35.5%"></u></div></div>
+        <div class="crew-c sub"><i>🥑</i><div><b>아보카도</b><small>비교자 · 읽기 전용</small><p>결과물을 참고 자료 옆에 놓고 다른 곳을 찾습니다.</p><span>18회 실행</span><em>측정 중</em></div></div>
+        <div class="crew-c"><i>🥒</i><div><b>피클</b><small>훅 · AI 아님</small><p>저장할 때마다 크기와 복잡도를 재고 그 자리에서 막습니다.</p><span>규칙 22개</span><em>기록 없음</em></div></div>
+        <div class="crew-c"><i>🧀</i><div><b>치즈</b><small>사서 · 실패·스킬 RAG</small><p>일을 시작하기 전에 가장 관련 있는 지난 실패와 해결법 5건을 건넵니다.</p><span>기록 629 + 91건</span><em>Recall@5 66.7%</em><u class="g" style="--w:66.7%"></u></div></div>
       </div>
     </div>
     <div class="crew-lane red">
-      <div class="crew-tag"><b>Red line</b><span>audit</span></div>
+      <div class="crew-tag"><b>빨간 줄</b><span>검수</span></div>
       <div class="crew-row">
-        <div class="crew-c"><i>🟡</i><div><b>Mustard</b><small>Rule auditor · GPT</small><p>Checks every diff against the written rules, line by line.</p><span>1,465 verdicts</span><em>Lets through 55.6%</em><u class="o" style="--w:55.6%"></u></div></div>
-        <div class="crew-c"><i>🔥</i><div><b>Hot Sauce</b><small>Final auditor · GPT via Codex</small><p>Hunts for defects on purpose. No PASS, no commit.</p><span>359 verdicts</span><em>Lets through 40.4%</em><u class="o" style="--w:40.4%"></u></div></div>
+        <div class="crew-c"><i>🟡</i><div><b>머스터드</b><small>규약 검수관 · GPT</small><p>바뀐 코드를 적어 둔 규칙과 한 줄씩 대조합니다.</p><span>판정 1,465건</span><em>통과 55.6%</em><u class="o" style="--w:55.6%"></u></div></div>
+        <div class="crew-c"><i>🔥</i><div><b>핫소스</b><small>최종 검수관 · Codex의 GPT</small><p>일부러 결함을 찾아다닙니다. PASS가 없으면 커밋도 없습니다.</p><span>판정 359건</span><em>통과 40.4%</em><u class="o" style="--w:40.4%"></u></div></div>
       </div>
     </div>
     <div class="crew-lane bot">
-      <div class="crew-tag"><b>Bottom bread</b><span>isolation</span></div>
+      <div class="crew-tag"><b>아래 빵</b><span>격리</span></div>
       <div class="crew-row">
-        <div class="crew-c"><i>⏲️</i><div><b>Toaster</b><small>Runner · not an AI</small><p>Starts each session, calls the auditors, commits only the audited tree.</p><span>243 Steps done</span><em>0 rolled back</em></div></div>
-        <div class="crew-c"><i>🍄</i><div><b>Truffle</b><small>Finale chef · top model, max effort</small><p>Two last passes over the hard-problem shelf at project end.</p><span>5 waiting</span><em>Not yet deployed</em></div></div>
-        <div class="crew-c soon"><i>🌿</i><div><b>Parsley</b><small>Defect analyst · joins in v6.6.9</small><p>Bundles leftover minor defects and pins them to a later Step.</p><em>Onboarding</em></div></div>
+        <div class="crew-c"><i>⏲️</i><div><b>토스터</b><small>실행기 · AI 아님</small><p>세션을 하나씩 열고, 검수관을 부르고, 검수한 트리만 커밋합니다.</p><span>완료 단계 243개</span><em>되돌림 0</em></div></div>
+        <div class="crew-c"><i>🍄</i><div><b>트러플</b><small>마무리 셰프 · 최고 모델, 최대 추론</small><p>프로젝트 끝에 어려운 문제 보관소를 두 번 더 손봅니다.</p><span>대기 5건</span><em>아직 투입 전</em></div></div>
+        <div class="crew-c soon"><i>🌿</i><div><b>파슬리</b><small>결함 분석가 · v6.6.9부터 합류</small><p>남은 작은 결함을 묶어 뒤 단계에 붙여 둡니다.</p><em>합류 준비 중</em></div></div>
       </div>
     </div>
-    <p class="crew-more">Our previous final auditor (Gemini) passed 55 out of 55 Steps and was replaced on 8 Nov. <a href="../wiki/harness/#s6-1">Full crew cards (Korean) →</a></p>
+    <p class="crew-more">이전 최종 검수관(Gemini)은 55개 단계를 55개 모두 통과시켜 11월 8일에 교체했습니다. <a href="/wiki/harness/#s6-1">팀 카드 전체 보기 →</a></p>
   </div>
-  <figure class="arch"><a href="../assets/harness-arch-en-dark.svg" target="_blank" rel="noopener"><img src="../assets/harness-arch-en-dark.svg" alt="Red-Sandwich Harness full mechanism: human, harness, AI session and independent audit lanes" loading="lazy"></a>
-    <figcaption>Full mechanism — click to enlarge. Orange: enforced by the harness · green: AI work · red: independent audit &amp; failure handling · blue: human decisions.</figcaption></figure>
-  <p class="retry">FAIL → a new session with raised effort reads the failure rack and patches; after five failures, non-blocking leftovers go to a hard-problem shelf and only blocking ones stop for a human.</p>
+  <figure class="arch"><a href="/assets/harness-arch-ko.svg" target="_blank" rel="noopener"><img src="/assets/harness-arch-ko.svg" alt="레드샌드위치 하네스 전체 구조: 사람, 하네스, AI 세션, 독립 검수 줄" loading="lazy"></a>
+    <figcaption>전체 구조(누르면 크게 봅니다). 주황: 하네스가 강제하는 것 · 초록: AI가 하는 일 · 빨강: 독립 검수와 실패 처리 · 파랑: 사람의 결정.</figcaption></figure>
+  <p class="retry">FAIL → 추론 등급을 올린 새 세션이 실패 랙을 읽고 고칩니다. 다섯 번 떨어지면 막지 않는 결함은 어려운 문제 보관소로 옮기고, 막는 결함만 사람이 볼 때까지 멈춥니다.</p>
   <div class="stats">
-    <div class="stat"><b>97</b><span>written rules (R01–R101): 22 enforced by code hooks, 33 judged by a GPT rule auditor, the rest are procedure</span></div>
-    <div class="stat"><b>213 · 0 failed</b><span>harness self-tests on deliberately broken dummy projects (19 paid-API tests skipped)</span></div>
-    <div class="stat"><b>5,289</b><span>regression tests passing in a single project (P.A.T, paper-trading only)</span></div>
-    <div class="stat"><b>0</b><span>leftover temp files after 900 atomic state writes under load</span></div>
-    <div class="stat"><b>2</b><span>independent audits per step — the builder never grades itself</span></div>
+    <div class="stat"><b>97</b><span>적어 둔 규칙(R01–R101): 코드 훅이 강제 22개, GPT 규약 검수관이 판정 33개, 나머지는 절차</span></div>
+    <div class="stat"><b>213 · 실패 0</b><span>일부러 망가뜨린 가짜 프로젝트로 돌린 하네스 자체 시험(유료 API 시험 19개 제외)</span></div>
+    <div class="stat"><b>5,289</b><span>한 프로젝트에서 통과한 회귀 시험(P.A.T, 모의 매매 전용)</span></div>
+    <div class="stat"><b>0</b><span>부하 속 원자적 상태 기록 900번 뒤 남은 임시 파일</span></div>
+    <div class="stat"><b>2</b><span>단계마다 독립 검수 횟수. 만든 쪽은 스스로 채점하지 않습니다</span></div>
   </div>
 </section>
 
 <section id="stack">
-  <h2>Tech stack</h2>
-  <p>Chosen per product; most tools run fully on the user's PC with no file uploads.</p>
+  <h2>기술 구성</h2>
+  <p>제품마다 맞는 것을 고릅니다. 대부분의 도구는 파일을 올리지 않고 사용자 PC 안에서 모두 돕니다.</p>
   <div class="stack">
-    <div><h3>AI orchestration</h3><p>Claude Code (hooks, MCP, sub-agents), OpenAI API &amp; Codex CLI, PowerShell runner, Python tooling, memory &amp; CPU guards</p></div>
-    <div><h3>Languages</h3><p>Python, TypeScript, Kotlin, Rust, C#, PowerShell</p></div>
-    <div><h3>Desktop apps</h3><p>Tauri 2 + React, PySide6 / PyQt6, pywebview, PyInstaller, signed release ZIPs with SHA-256</p></div>
-    <div><h3>AI / media</h3><p>PyTorch + CUDA, faster-whisper, TTS, Shap-E, TripoSG, FFmpeg (NVENC), Blender 5 add-ons, Remotion</p></div>
-    <div><h3>Web &amp; backend</h3><p>FastAPI, Node.js, Vite, Next.js, Cloudflare Workers + D1, SQLite (WAL, FTS5)</p></div>
-    <div><h3>3D &amp; games</h3><p>three.js, Rapier, cannon-es, Unity 6 (C#), Android / Android Automotive OS</p></div>
+    <div><h3>AI 운영</h3><p>Claude Code(훅, MCP, 보조 에이전트), OpenAI API와 Codex CLI, PowerShell 실행기, Python 도구, 메모리·CPU 가드</p></div>
+    <div><h3>언어</h3><p>Python, TypeScript, Kotlin, Rust, C#, PowerShell</p></div>
+    <div><h3>데스크톱 앱</h3><p>Tauri 2 + React, PySide6 / PyQt6, pywebview, PyInstaller, SHA-256을 붙인 서명 배포 ZIP</p></div>
+    <div><h3>AI · 미디어</h3><p>PyTorch + CUDA, faster-whisper, TTS, Shap-E, TripoSG, FFmpeg(NVENC), Blender 5 애드온, Remotion</p></div>
+    <div><h3>웹 · 백엔드</h3><p>FastAPI, Node.js, Vite, Next.js, Cloudflare Workers + D1, SQLite(WAL, FTS5)</p></div>
+    <div><h3>3D · 게임</h3><p>three.js, Rapier, cannon-es, Unity 6(C#), Android / Android Automotive OS</p></div>
   </div>
 </section>
 
 <section id="cloud">
-  <h2>Where we hit the wall</h2>
-  <p>Everything above was built and run on a small home setup: one main desktop (RTX 3060 12 GB, i5-12400F, 32 GB RAM), a separate RAG server for failure and skill records (Ryzen 5 2400G, 8 GB RAM, 120 GB SSD + 2 × 4 TB HDD), and four monitors — three 24-inch on the main PC, one on the RAG server as a live status board. Code is fine; graphics are not.
-    A lip-sync model alone needs ~11 GB, so heavy jobs queue one at a time through our own memory guard.
-    With cloud GPUs and credits we would render full-length virtual-singer videos, batch seller videos, and generate 3D assets at full quality.</p>
-  <p class="note">Partners and cloud programs: <a href="mailto:contact@turbowork.kr?subject=Partnership">contact@turbowork.kr</a></p>
+  <h2>벽에 부딪힌 곳</h2>
+  <p>위의 모든 것은 작은 집 작업 환경에서 만들고 돌렸습니다. 메인 데스크톱 한 대(RTX 3060 12 GB, i5-12400F, 32 GB RAM), 실패·스킬 기록용 RAG 서버 한 대(Ryzen 5 2400G, 8 GB RAM, 120 GB SSD + 4 TB HDD 2개), 모니터 네 대(메인 PC에 24인치 세 대, RAG 서버에 실시간 상황판 한 대)입니다. 코드는 문제없지만 그래픽은 모자랍니다.
+    립싱크 모델 하나에만 약 11 GB가 들어서, 무거운 작업은 자체 메모리 가드를 거쳐 하나씩 차례로 돌립니다.
+    클라우드 GPU와 크레딧이 있으면 가상 가수 영상을 전편으로 렌더하고, 판매자 영상을 한꺼번에 만들고, 3D 에셋을 최고 품질로 생성하겠습니다.</p>
+  <p class="note">파트너·클라우드 프로그램 문의: <a href="mailto:contact@turbowork.kr?subject=Partnership">contact@turbowork.kr</a></p>
 </section>
 
 <section id="portfolio">
-  <h2>Portfolio</h2>
-  <p>All numbers come from each project's own run logs; nothing without a record is claimed.</p>
+  <h2>포트폴리오</h2>
+  <p>모든 숫자는 각 프로젝트의 실행 기록에서 가져왔습니다. 기록이 없는 것은 내세우지 않습니다.</p>
 
-  <div class="group">Contests &amp; hackathons</div>
+  <div class="group">공모전 · 해커톤</div>
   <div class="cards">
-    <div class="card"><img class="shot" src="../assets/p/ahu.webp" alt="AHU dashboard linking unit structure and sensor values (demo data)" loading="lazy" decoding="async"><h3>GMP AHU AI self-diagnosis</h3><div class="meta">SK AI Hackathon (AI Idea League) · submitted</div>
-      <p>Diagnoses clean-room air-handling units from PLC history and SOPs; read-only, never writes to the PLC. FastAPI, SQLite, OpenAI.</p>
-      <div class="proof">4 AHU units · 7 synthetic fault scenarios</div></div>
-    <div class="card"><img class="shot" src="../assets/p/pleos1.webp" alt="Pleos Concierge parked screen with comfort controls" loading="lazy" decoding="async"><h3>Pleos Concierge</h3><div class="meta">Hyundai Motor Group in-vehicle app challenge · submitted Nov 2026</div>
-      <p>Android Automotive concierge with a pure-Kotlin safety core that blocks interaction while driving. Demo build.</p>
-      <div class="proof">core 23/23 · DEMO 48/48 tests · signed APK ·
+    <div class="card"><img class="shot" src="/assets/p/ahu.webp" alt="공조기 구조와 센서 값을 잇는 AHU 대시보드(시연용 자료)" loading="lazy" decoding="async"><h3>GMP 공조기(AHU) AI 자가진단</h3><div class="meta">SK AI 해커톤(AI 아이디어 리그) · 제출 완료</div>
+      <p>PLC 이력과 표준작업지침서로 클린룸 공조기를 진단합니다. 읽기만 하고 PLC에는 쓰지 않습니다. FastAPI, SQLite, OpenAI.</p>
+      <div class="proof">공조기 4대 · 합성 고장 시나리오 7개</div></div>
+    <div class="card"><img class="shot" src="/assets/p/pleos1.webp" alt="주차 중 편의 기능을 보여 주는 Pleos Concierge 화면" loading="lazy" decoding="async"><h3>Pleos Concierge</h3><div class="meta">현대자동차그룹 차량용 앱 챌린지 · 2026년 11월 제출</div>
+      <p>주행 중에는 조작을 막는 순수 Kotlin 안전 핵심을 갖춘 안드로이드 오토모티브 컨시어지입니다. 시연용 빌드입니다.</p>
+      <div class="proof">핵심 23/23 · 시연 48/48 시험 · 서명된 APK ·
         <a href="https://github.com/Turbowork-aibuilder/pleos-concierge" target="_blank" rel="noopener">GitHub</a> ·
-        <a href="https://youtu.be/kchZ4HQ-EuE" target="_blank" rel="noopener">demo video</a></div></div>
-    <div class="card"><img class="shot" src="../assets/p/ntl.webp" alt="Public score history: own models vs reproduced public notebooks" loading="lazy" decoding="async"><h3>Name That LLM</h3><div class="meta">Kaggle competition · in progress</div>
-      <p>Identifying which of 18 language models wrote a text. Own CPU model reached 0.297; best public score 0.695 comes from reproducing public notebooks unchanged — our own modifications on top have not beaten it yet. Every experiment fixes its acceptance rule before seeing results.</p>
-      <div class="proof">best public score 0.695 (Nov 16, 2026) · <a href="../wiki/kaggle/">full log (Korean)</a></div></div>
+        <a href="https://youtu.be/kchZ4HQ-EuE" target="_blank" rel="noopener">시연 영상</a></div></div>
+    <div class="card"><img class="shot" src="/assets/p/ntl.webp" alt="공개 점수 추이: 자체 모델과 재현한 공개 노트북 비교" loading="lazy" decoding="async"><h3>Name That LLM</h3><div class="meta">Kaggle 대회 · 진행 중</div>
+      <p>글을 쓴 언어 모델을 18개 중에서 맞히는 대회입니다. 자체 CPU 모델은 0.297까지 올렸고, 최고 공개 점수 0.695는 공개 노트북을 그대로 재현해 얻었습니다. 그 위에 얹은 자체 수정은 아직 이 점수를 넘지 못했습니다. 실험마다 결과를 보기 전에 합격 기준을 먼저 고정합니다.</p>
+      <div class="proof">최고 공개 점수 0.695(2026년 11월 16일) · <a href="/wiki/kaggle/">전체 기록</a></div></div>
   </div>
 
-  <div class="group">Products (Turbowork brand)</div>
+  <div class="group">제품(터보워크 브랜드)</div>
   <div class="cards">
-    <div class="card"><img class="shot" src="../assets/p/vocal.webp" alt="Vocal Studio desktop app" loading="lazy" decoding="async"><h3>Vocal Studio</h3><div class="meta">Tauri 2 + React, Python · on sale (Kmong)</div><p>Character TTS and narration to auto-subtitled, synced, mastered video.</p><div class="proof">84 engine tests passed</div></div>
-    <div class="card"><img class="shot" src="../assets/p/subtitle.webp" alt="Subtitle Generator facts card" loading="lazy" decoding="async"><h3>Subtitle Generator &amp; Batch</h3><div class="meta">Python, Tauri 2, local speech recognition</div><p>Korean video to SRT drafts on the user's PC, with a crash-safe batch queue.</p><div class="proof">409 regression tests · UI 22/22</div></div>
-    <div class="card"><img class="shot" src="../assets/p/syncsubs.webp" alt="Sync Subtitle Maker timing screen" loading="lazy" decoding="async"><h3>Sync Subtitle Maker</h3><div class="meta">Tauri 2, TypeScript, Rust · on sale</div><p>Audio + script to timed SRT using silence analysis — no AI API.</p><div class="proof">87 tests passed</div></div>
-    <div class="card"><img class="shot" src="../assets/p/cutcatch.webp" alt="CutCatch screen recorder features" loading="lazy" decoding="async"><h3>CutCatch</h3><div class="meta">Python, FFmpeg (NVENC) · installer 0.9.4</div><p>Screen recording and capture for Windows, with an automated lecture-recording mode.</p><div class="proof">152 tests passed</div></div>
-    <div class="card"><img class="shot" src="../assets/p/quickprompt.webp" alt="QuickPrompt reply popup" loading="lazy" decoding="async"><h3>QuickPrompt CS</h3><div class="meta">Python, PyQt6 · portable v1.1.1</div><p>One hotkey shows reply snippets beside the cursor and pastes into the original field.</p><div class="proof">87 tests, OK</div></div>
-    <div class="card"><img class="shot" src="../assets/p/seller.webp" alt="Cross-border seller margin calculator" loading="lazy" decoding="async"><h3>Seller automation</h3><div class="meta">Python, Naver Commerce API</div><p>Margin calculator, listing via API, order sheets for a live cross-border store; NStorePriceGuard watches competitor prices (changes locked).</p><div class="proof">528 · 172 tests passed</div></div>
-    <div class="card"><img class="shot" src="../assets/p/dealbite.webp" alt="Dealbite calculator home" loading="lazy" decoding="async"><h3>Dealbite</h3><div class="meta">Live at <a href="https://dealbite.kr/#tools">dealbite.kr</a></div><p>Free shopping calculators today; next, a price-history deal service that filters fake discounts.</p></div>
+    <div class="card"><img class="shot" src="/assets/p/vocal.webp" alt="보컬 스튜디오 데스크톱 앱" loading="lazy" decoding="async"><h3>보컬 스튜디오</h3><div class="meta">Tauri 2 + React, Python · 크몽 판매 중</div><p>캐릭터 TTS와 내레이션을 자막·싱크·마스터링까지 끝낸 영상으로 만듭니다.</p><div class="proof">엔진 시험 84개 통과</div></div>
+    <div class="card"><img class="shot" src="/assets/p/subtitle.webp" alt="자막 생성기 소개 카드" loading="lazy" decoding="async"><h3>자막 생성기 · 일괄 처리</h3><div class="meta">Python, Tauri 2, PC 안 음성 인식</div><p>한국어 영상을 사용자 PC에서 SRT 초안으로 바꿉니다. 중간에 꺼져도 이어지는 일괄 대기열이 있습니다.</p><div class="proof">회귀 시험 409개 · UI 22/22</div></div>
+    <div class="card"><img class="shot" src="/assets/p/syncsubs.webp" alt="싱크 자막 메이커 타이밍 화면" loading="lazy" decoding="async"><h3>싱크 자막 메이커</h3><div class="meta">Tauri 2, TypeScript, Rust · 판매 중</div><p>음성과 대본을 무음 분석으로 맞춰 시간이 들어간 SRT를 만듭니다. AI API를 쓰지 않습니다.</p><div class="proof">시험 87개 통과</div></div>
+    <div class="card"><img class="shot" src="/assets/p/cutcatch.webp" alt="CutCatch 화면 녹화 기능" loading="lazy" decoding="async"><h3>CutCatch</h3><div class="meta">Python, FFmpeg(NVENC) · 설치판 0.9.4</div><p>Windows용 화면 녹화·캡처 도구로, 강의 자동 녹화 모드가 있습니다.</p><div class="proof">시험 152개 통과</div></div>
+    <div class="card"><img class="shot" src="/assets/p/quickprompt.webp" alt="QuickPrompt 답변 팝업" loading="lazy" decoding="async"><h3>QuickPrompt CS</h3><div class="meta">Python, PyQt6 · 실행판 v1.1.1</div><p>단축키 하나로 커서 옆에 답변 문구를 띄우고 원래 입력칸에 붙여 넣습니다.</p><div class="proof">시험 87개 OK</div></div>
+    <div class="card"><img class="shot" src="/assets/p/seller.webp" alt="해외구매대행 마진 계산기" loading="lazy" decoding="async"><h3>판매 자동화</h3><div class="meta">Python, 네이버 커머스 API</div><p>운영 중인 해외구매대행 매장의 마진 계산, API 상품 등록, 주문서를 맡습니다. NStorePriceGuard는 경쟁사 가격을 지켜봅니다(변경 잠금).</p><div class="proof">시험 528 · 172개 통과</div></div>
+    <div class="card"><img class="shot" src="/assets/p/dealbite.webp" alt="딜바이트 계산기 첫 화면" loading="lazy" decoding="async"><h3>딜바이트</h3><div class="meta"><a href="https://dealbite.kr/#tools">dealbite.kr</a>에서 운영 중</div><p>지금은 무료 쇼핑 계산기를 제공하고, 다음으로 가짜 할인을 걸러 내는 가격 이력 특가 서비스를 준비합니다.</p></div>
   </div>
 
-  <div class="group">Engines, AI tools &amp; experiments</div>
+  <div class="group">엔진 · AI 도구 · 실험</div>
   <div class="cards">
-    <div class="card"><img class="shot" src="../assets/p/asset3d.webp" alt="Generated 3D chair asset" loading="lazy" decoding="async"><h3>Blender AI 3D Asset Generator</h3><div class="meta">PyTorch + CUDA, Shap-E, FastAPI, Blender 5.2, C#</div><p>Text or image to PBR-textured GLB, imported straight into Blender.</p><div class="proof">263 tests · text-to-3D 38.4 s on RTX 3060</div></div>
-    <div class="card"><img class="shot" src="../assets/p/assetpipe.webp" alt="Generated game assets placed in a test scene" loading="lazy" decoding="async"><h3>assetpipe</h3><div class="meta">Python, Blender, TripoSG, Unity 6</div><p>Game asset pipeline with cost, license and SHA-256 recorded per asset.</p><div class="proof">14/14 steps · 88 tests + 8 real Unity tests</div></div>
-    <div class="card"><img class="shot" src="../assets/p/control.webp" alt="Control Center node board" loading="lazy" decoding="async"><h3>Control Center</h3><div class="meta">Python, pystray, pywebview, MCP</div><p>Tray app watching PCs, servers, pipelines and MCP plugs; exposes a read-only MCP server.</p><div class="proof">760 tests passed</div></div>
-    <div class="card"><img class="shot" src="../assets/p/meeting.webp" alt="AI Meeting Room facts card" loading="lazy" decoding="async"><h3>AI Meeting Room</h3><div class="meta">Python, edge-tts, faster-whisper</div><p>Claude and Codex debate a decision in a CLI meeting with voice.</p><div class="proof">685 tests passed</div></div>
-    <div class="card"><img class="shot" src="../assets/p/coder.webp" alt="Local Coder editor" loading="lazy" decoding="async"><h3>Local Coder</h3><div class="meta">Ollama, Aider, pywebview</div><p>Offline coding assistant on a 12 GB GPU.</p><div class="proof">147 tests passed</div></div>
-    <div class="card"><img class="shot" src="../assets/p/taste_card.webp" alt="Taste Meter result card" loading="lazy" decoding="async"><h3>Taste Meter</h3><div class="meta">FastAPI, Playwright</div><p>Web app that measures taste sensitivity against standard products and compares friends.</p><div class="proof">1,307 tests passed</div></div>
+    <div class="card"><img class="shot" src="/assets/p/asset3d.webp" alt="생성한 3D 의자 에셋" loading="lazy" decoding="async"><h3>Blender AI 3D 에셋 생성기</h3><div class="meta">PyTorch + CUDA, Shap-E, FastAPI, Blender 5.2, C#</div><p>글이나 그림을 PBR 질감이 입혀진 GLB로 만들어 Blender로 바로 불러옵니다.</p><div class="proof">시험 263개 · RTX 3060에서 글→3D 38.4초</div></div>
+    <div class="card"><img class="shot" src="/assets/p/assetpipe.webp" alt="시험 장면에 배치한 생성 게임 에셋" loading="lazy" decoding="async"><h3>assetpipe</h3><div class="meta">Python, Blender, TripoSG, Unity 6</div><p>에셋마다 비용, 라이선스, SHA-256을 기록하는 게임 에셋 공정입니다.</p><div class="proof">14/14 단계 · 시험 88개 + 실제 Unity 시험 8개</div></div>
+    <div class="card"><img class="shot" src="/assets/p/control.webp" alt="제어 센터 노드 보드" loading="lazy" decoding="async"><h3>제어 센터</h3><div class="meta">Python, pystray, pywebview, MCP</div><p>PC, 서버, 공정, MCP 연결을 지켜보는 트레이 앱으로, 읽기 전용 MCP 서버를 제공합니다.</p><div class="proof">시험 760개 통과</div></div>
+    <div class="card"><img class="shot" src="/assets/p/meeting.webp" alt="AI 회의실 소개 카드" loading="lazy" decoding="async"><h3>AI 회의실</h3><div class="meta">Python, edge-tts, faster-whisper</div><p>Claude와 Codex가 음성이 있는 CLI 회의에서 한 가지 결정을 두고 토론합니다.</p><div class="proof">시험 685개 통과</div></div>
+    <div class="card"><img class="shot" src="/assets/p/coder.webp" alt="로컬 코더 편집기" loading="lazy" decoding="async"><h3>로컬 코더</h3><div class="meta">Ollama, Aider, pywebview</div><p>12 GB GPU 한 장에서 인터넷 없이 도는 코딩 도우미입니다.</p><div class="proof">시험 147개 통과</div></div>
+    <div class="card"><img class="shot" src="/assets/p/taste_card.webp" alt="입맛 측정기 결과 카드" loading="lazy" decoding="async"><h3>입맛 측정기</h3><div class="meta">FastAPI, Playwright</div><p>표준 제품을 기준으로 입맛의 예민함을 재고 친구와 비교하는 웹 앱입니다.</p><div class="proof">시험 1,307개 통과</div></div>
   </div>
 
-  <div class="group">Games &amp; media</div>
+  <div class="group">게임 · 미디어</div>
   <div class="cards">
-    <div class="card"><img class="shot" src="../assets/p/stone.webp" alt="Stone Stacking basalt canyon scene" loading="lazy" decoding="async"><h3>Stone Stacking</h3><div class="meta">three.js, cannon-es, WebSocket</div><p>Calm multiplayer stone-stacking game.</p><div class="proof">release ZIP · 26 tests passed</div></div>
-    <div class="card"><img class="shot" src="../assets/p/unboxing.webp" alt="Unboxing House gameplay: peeling the tape" loading="lazy" decoding="async"><h3>Unboxing House</h3><div class="meta">Android</div><p>Casual unboxing game; release build (AAB) ready, Google Play setup in progress.</p></div>
-    <div class="card"><img class="shot" src="../assets/p/snowland.webp" alt="Snowland Sandbox facts card" loading="lazy" decoding="async"><h3>Snowland Sandbox</h3><div class="meta">Vite, TypeScript, three.js, Rapier</div><p>Fixed 60 Hz physics decoupled from display rate, capped catch-up steps.</p></div>
-    <div class="card"><img class="shot" src="../assets/p/trot.webp" alt="AI-generated virtual singer, music video scene" loading="lazy" decoding="async"><h3>Trot Joseon TV</h3><div class="meta">YouTube channel</div><p>Korean trot sung by our original virtual singer — lip-sync, rendering and upscaling.
-      <a href="https://www.youtube.com/channel/UCmMWkZbeVCIr8pg_EyIYn3w" target="_blank" rel="noopener">Watch</a></p></div>
+    <div class="card"><img class="shot" src="/assets/p/stone.webp" alt="현무암 협곡에서 돌을 쌓는 장면" loading="lazy" decoding="async"><h3>돌쌓기</h3><div class="meta">three.js, cannon-es, WebSocket</div><p>차분하게 돌을 쌓는 멀티플레이 게임입니다.</p><div class="proof">배포 ZIP · 시험 26개 통과</div></div>
+    <div class="card"><img class="shot" src="/assets/p/unboxing.webp" alt="언박싱 하우스 게임 화면: 테이프 뜯기" loading="lazy" decoding="async"><h3>언박싱 하우스</h3><div class="meta">Android</div><p>가볍게 상자를 여는 캐주얼 게임입니다. 배포 빌드(AAB)는 준비됐고 Google Play 등록을 진행하고 있습니다.</p></div>
+    <div class="card"><img class="shot" src="/assets/p/snowland.webp" alt="스노랜드 샌드박스 소개 카드" loading="lazy" decoding="async"><h3>스노랜드 샌드박스</h3><div class="meta">Vite, TypeScript, three.js, Rapier</div><p>화면 주사율과 분리한 60 Hz 고정 물리에, 따라잡기 단계 수에 상한을 두었습니다.</p></div>
+    <div class="card"><img class="shot" src="/assets/p/trot.webp" alt="AI로 만든 가상 가수의 뮤직비디오 장면" loading="lazy" decoding="async"><h3>트로트조선TV</h3><div class="meta">유튜브 채널</div><p>자체 가상 가수가 부르는 한국 트로트입니다. 립싱크, 렌더, 업스케일을 직접 합니다.
+      <a href="https://www.youtube.com/channel/UCmMWkZbeVCIr8pg_EyIYn3w" target="_blank" rel="noopener">보러 가기</a></p></div>
   </div>
-  <p class="note">Test counts are as recorded in each project's logs at the time noted there; some predate later changes.</p>
+  <p class="note">시험 개수는 각 프로젝트 기록에 적힌 시점의 값입니다. 일부는 이후 변경 전의 숫자입니다.</p>
 </section>
 
 
 
 <footer id="contact">
-  Turbowork (TJ Soft) · Daejeon, Republic of Korea · <a href="mailto:contact@turbowork.kr">contact@turbowork.kr</a> ·
+  터보워크(티제이소프트) · 대전광역시 · <a href="mailto:contact@turbowork.kr">contact@turbowork.kr</a> ·
   <a href="https://www.linkedin.com/in/taejin-eom-594b6244b/" target="_blank" rel="noopener">LinkedIn</a> ·
   <a href="https://github.com/jjangkjy5607-dev/red-sandwich-harness" target="_blank" rel="noopener">GitHub</a> ·
-  <a href="https://dealbite.kr/#tools">Dealbite calculators</a> ·
-  <a href="../wiki/">터보워크 위키 (한국어)</a> ·
-  <a href="../privacy/">Privacy policy</a>
+  <a href="https://dealbite.kr/#tools">딜바이트 계산기</a> ·
+  <a href="/wiki/">터보워크 위키</a> ·
+  <a href="/privacy/">개인정보처리방침</a>
 </footer>
 </div>
-<script src="../assets/upgrade.js" defer></script>
-<script src="../assets/pipeline-motion.js" defer></script>
+<script src="/assets/upgrade.js" defer></script>
+<script src="/assets/pipeline-motion.js" defer></script>
 <script>
 /* 모션 블록(.pm)이 30% 이상 보이는 동안 위쪽 영상을 잠시 멈추고, 벗어나면 다시 재생(원래 재생 중이었고 사용자가 직접 멈추지 않았을 때만) */
 (() => {
