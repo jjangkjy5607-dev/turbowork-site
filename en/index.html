@@ -3,233 +3,53 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Turbowork · Forward-deployed AI engineering for enterprises</title>
-<meta name="description" content="Turbowork is a forward-deployed AI engineering startup in Korea. We work beside your team, build AI automation inside your systems, prove every step with an independent auditor, and stay until it runs.">
-<meta property="og:type" content="website">
+<title>Turbowork · Forward-deployed AI engineering</title>
+<meta name="description" content="Turbowork embeds with your team, builds AI automation inside your systems, proves every step with an independent auditor, and runs it until your team can.">
 <link rel="canonical" href="https://turbowork.kr/en/">
 <link rel="alternate" hreflang="ko" href="https://turbowork.kr/">
 <link rel="alternate" hreflang="en" href="https://turbowork.kr/en/">
 <link rel="alternate" hreflang="x-default" href="https://turbowork.kr/">
+<meta property="og:type" content="website">
 <meta property="og:url" content="https://turbowork.kr/en/">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="ko_KR">
 <meta property="og:title" content="Turbowork · Forward-deployed AI engineering">
-<meta property="og:description" content="We embed with your team and ship AI automation that keeps running — built by our AI Factory, checked by an independent auditor, handed over with the evidence.">
-<meta property="og:image" content="https://turbowork.kr/assets/turbowork-hero.jpg">
-<meta property="og:image:width" content="1280">
-<meta property="og:image:height" content="720">
+<meta property="og:description" content="Turbowork embeds with your team, builds AI automation inside your systems, proves every step with an independent auditor, and runs it until your team can.">
+<meta property="og:image" content="https://turbowork.kr/assets/img/mobility.webp">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png">
 <link rel="apple-touch-icon" href="/assets/favicon-192.png">
-<meta name="twitter:card" content="summary_large_image">
-<style>
-:root { --bg:#0b0e14; --bg2:#141a24; --fg:#eef1f6; --muted:#9aa3b2; --line:#252c3a; --card:#121822; --a:#ff7a33; --b:#ff4d8d; --ok:#7ee0a8; --red:#ff5a5a; }
-* { box-sizing:border-box; }
-html { background:#0b0e14; }
-body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 "Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,Roboto,sans-serif; }
-a { color:var(--a); }
-.wrap { max-width:1080px; margin:0 auto; padding:0 16px; }
-header.top { display:flex; justify-content:space-between; align-items:center; padding:18px 0; font-size:14px; color:var(--muted); }
-header.top b { color:var(--fg); font-size:17px; letter-spacing:-.01em; }
-header.top nav a { color:var(--muted); text-decoration:none; margin-left:18px; }
-.hero { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); gap:32px; align-items:center; padding:20px 0 0; }
-.eyebrow { display:inline-block; font-size:13px; font-weight:700; color:var(--a); letter-spacing:.04em; text-transform:uppercase; margin:0 0 14px; }
-.hero h1 { font-size:clamp(32px,5vw,50px); line-height:1.07; letter-spacing:-.035em; margin:0 0 16px; }
-.lead { font-size:19px; color:var(--muted); margin:0; max-width:620px; }
-.cta { display:flex; flex-wrap:wrap; gap:12px; margin:26px 0 0; }
-.btn { display:inline-block; padding:13px 22px; border-radius:12px; font-weight:700; text-decoration:none; }
-.btn.go { color:#140c08; background:linear-gradient(90deg,var(--a),var(--b)); box-shadow:0 8px 24px rgba(255,90,90,.25); }
-.btn.ghost { color:var(--fg); border:1px solid var(--line); background:var(--card); }
-.btn:focus-visible { outline:3px solid var(--fg); outline-offset:3px; }
-.glance { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:22px 22px 18px; }
-.glance h2 { font-size:15px; letter-spacing:0; color:var(--muted); margin:0 0 12px; font-weight:600; }
-.glance ol { list-style:none; margin:0; padding:0; counter-reset:g; }
-.glance li { counter-increment:g; display:grid; grid-template-columns:30px minmax(0,1fr); gap:10px; padding:10px 0; border-top:1px solid var(--line); font-size:15px; }
-.glance li:first-child { border-top:0; }
-.glance li::before { content:counter(g); width:26px; height:26px; border-radius:50%; display:grid; place-items:center; font-size:13px; font-weight:700; color:#140c08; background:linear-gradient(135deg,var(--a),var(--b)); }
-.glance li b { display:block; }
-.glance li span { color:var(--muted); font-size:13.5px; }
-.honest { margin:0 0 16px; padding:12px 16px; border:1px dashed var(--line); border-radius:12px; color:var(--muted); font-size:14px; }
-.honest b { color:var(--fg); }
-section { padding:64px 0 8px; }
-h2 { font-size:clamp(24px,3.6vw,34px); letter-spacing:-.025em; margin:0 0 10px; }
-h2 + p { color:var(--muted); max-width:760px; margin:0 0 26px; }
-.cards { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; }
-.cards.four { grid-template-columns:repeat(4,minmax(0,1fr)); }
-.card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px 20px; }
-.card h3 { margin:0 0 6px; font-size:17px; letter-spacing:-.01em; }
-.card p { margin:0; font-size:14.5px; color:#c9cfdb; }
-.card .meta { font-size:12.5px; color:var(--muted); margin:0 0 8px; }
-.card .proof { margin-top:10px; font-size:13px; color:var(--ok); }
-.card img.shot { display:block; width:calc(100% + 40px); margin:-18px -20px 14px; aspect-ratio:16/10; object-fit:cover; object-position:top; border-radius:14px 14px 0 0; border-bottom:1px solid var(--line); background:#0b0e14; }
-.steps { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:12px; margin:0; padding:0; list-style:none; counter-reset:s; }
-.steps li { counter-increment:s; background:var(--card); border:1px solid var(--line); border-top:3px solid var(--a); border-radius:14px; padding:16px 16px 18px; }
-.steps li::before { content:"0" counter(s); display:block; font-size:12px; color:var(--muted); font-weight:700; letter-spacing:.06em; margin-bottom:4px; }
-.steps li b { display:block; font-size:17px; margin-bottom:6px; }
-.steps li span { font-size:14px; color:#c9cfdb; }
-.method { margin:18px 0 0; font-size:14px; color:var(--muted); }
-.stats { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; }
-.stat { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px 18px; }
-.stat b { display:block; font-size:30px; letter-spacing:-.02em; }
-.stat span { color:var(--muted); font-size:14px; }
-.note { font-size:13px; color:var(--muted); margin-top:16px; }
-.team { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:12px; }
-.facts { display:flex; flex-wrap:wrap; gap:8px; margin:14px 0 0; padding:0; list-style:none; }
-.facts li { font-size:13px; color:var(--muted); border:1px solid var(--line); border-radius:999px; padding:4px 12px; }
-.facts li b { color:var(--fg); font-weight:600; }
-.contact { text-align:center; background:var(--card); border:1px solid var(--line); border-radius:18px; padding:36px 20px; }
-.contact h2 { margin-bottom:8px; }
-.contact p { color:var(--muted); margin:0 auto 22px; max-width:620px; }
-footer { margin:64px 0 0; padding:22px 0 40px; border-top:1px solid var(--line); color:var(--muted); font-size:14px; }
-footer a { white-space:nowrap; }
-@media (max-width:900px) { .hero { grid-template-columns:1fr; } .steps { grid-template-columns:repeat(2,minmax(0,1fr)); } .cards.four, .stats { grid-template-columns:repeat(2,minmax(0,1fr)); } }
-@media (max-width:760px) {
-  header.top { flex-wrap:wrap; row-gap:6px; padding:12px 0; }
-  header.top nav { width:100%; display:flex; gap:16px; overflow-x:auto; white-space:nowrap; scrollbar-width:none; padding-bottom:4px; }
-  header.top nav::-webkit-scrollbar { display:none; }
-  header.top nav a { margin-left:0; font-size:13.5px; padding:4px 0; }
-  .cards, .team { grid-template-columns:1fr; }
-  .hero { padding-top:20px; }
-}
-@media (max-width:480px) { .steps, .cards.four, .stats { grid-template-columns:1fr; } .btn { width:100%; text-align:center; } }
-</style>
-<link rel="stylesheet" href="../assets/upgrade.css">
-<link rel="stylesheet" href="../assets/replay.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Turbowork", "alternateName": ["터보워크", "티제이소프트", "TJ Soft"], "url": "https://turbowork.kr/", "logo": "https://turbowork.kr/assets/icon.png", "foundingDate": "2026-09-30", "founder": {"@type": "Person", "name": "Taejin Eom", "alternateName": "엄태진"}, "address": {"@type": "PostalAddress", "addressLocality": "Daejeon", "addressCountry": "KR"}, "sameAs": ["https://www.linkedin.com/in/taejin-eom-594b6244b/", "https://github.com/jjangkjy5607-dev/red-sandwich-harness"], "description": "Turbowork (TJ Soft) is a forward-deployed AI engineering startup in Daejeon, South Korea. It builds AI automation inside client systems with an audited AI Factory pipeline and stays through operation and handover.", "email": "contact@turbowork.kr"}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Turbowork", "alternateName": ["터보워크", "TJ Soft"], "url": "https://turbowork.kr/"}</script>
+<link rel="preload" as="image" href="../assets/img/mobility.webp">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/home.css">
 </head>
-<body>
-<div class="wrap">
-<header class="top"><b>Turbowork</b><nav><a href="#gap">Why</a><a href="#how">How we work</a><a href="#factory">AI Factory</a><a href="#proof">Proof</a><a href="#built">Built</a><a href="#team">Team</a><a href="#contact">Contact</a><a href="../wiki/">위키(한국어)</a></nav></header>
+<body data-nav="over">
+<div id="tw-nav"></div>
+<main>
+<section class="hero"><div class="bg" aria-hidden="true"></div><div class="in">
+<p class="word" aria-hidden="true">TURBOWORK</p><h1>AI automation that <em>keeps running</em> on the ground</h1><p>Start with one workflow. We build it, audit it, and run it with you.</p>
+<div class="cta"><a class="tw-btn solid" href="mailto:contact@turbowork.kr">Talk to us</a><a class="tw-btn line" href="#built">See our work</a></div></div>
+<span class="scroll" aria-hidden="true">SCROLL</span></section>
 
-<div class="hero">
-  <div>
-    <p class="eyebrow">Forward-deployed AI engineering</p>
-    <h1>We embed with your team and ship AI automation <span class="grad">that keeps running.</span></h1>
-    <p class="lead">Turbowork is a forward-deployed engineering startup in Korea. We sit with the people who do the work,
-      build the automation inside your systems, prove every step with an independent auditor, and stay until it runs on its own.</p>
-    <p class="cta"><a class="btn go" href="mailto:contact@turbowork.kr?subject=One%20workflow%20to%20automate">Bring us one workflow →</a><a class="btn ghost" href="#how">How an engagement runs</a></p>
-  </div>
-  <aside class="glance" aria-labelledby="glance-h">
-    <h2 id="glance-h">An engagement at a glance</h2>
-    <ol>
-      <li><div><b>One workflow, one owner</b><span>We start narrow: a single process your team runs every week.</span></div></li>
-      <li><div><b>Built where it lives</b><span>Your data, your servers, your tools. On-premise when it has to be.</span></div></li>
-      <li><div><b>Checked by someone else</b><span>Every build step gets a verdict from a model of another vendor.</span></div></li>
-      <li><div><b>Run, then hand over</b><span>Monitoring, fixes, and a handover your team can own.</span></div></li>
-    </ol>
-  </aside>
-</div>
-<div class="rp" data-replay data-p="0" aria-label="Replay of a real pipeline run: Control Center, Step 16, 15 Nov 2026">
-  <div class="rp-head"><span class="rp-live"><i></i>Replay of a real run</span><span>Control Center · Step 16 · 15 Nov 2026 · FAIL → PASS in 28&nbsp;min</span><span class="rp-badge" aria-live="polite">BUILDING</span></div>
-  <div class="rp-tw"><span class="rp-rail" aria-hidden="true"></span><span class="rp-beam" aria-hidden="true"></span>
-  <ol class="rp-track">
-    <li class="rp-n on"><i>1</i><b>Build</b><small>AI session</small></li>
-    <li class="rp-n"><i>2</i><b>Audit</b><small>other vendor</small></li>
-    <li class="rp-n"><i>3</i><b>Patch</b><small>new session</small></li>
-    <li class="rp-n"><i>4</i><b>Re-audit</b><small>round&nbsp;2</small></li>
-    <li class="rp-n"><i>5</i><b>Ship</b><small>commit · hand over</small></li>
-  </ol></div>
-  <ol class="rp-log">
-    <li class="show now"><em>build</em><span>session opens with the step spec and past failures loaded</span></li>
-    <li class="f"><em>audit</em><span>FAIL: a 600-level nested JSON crashes the to-do reader</span></li>
-    <li><em>patch</em><span>reader now returns an empty board with an error, no crash</span></li>
-    <li class="p"><em>audit</em><span>PASS: independent GPT auditor, round&nbsp;2</span></li>
-    <li class="p"><em>commit</em><span>fe39756: only the audited tree is committed</span></li>
-  </ol>
-  <p class="rp-foot">From our own audit records. Times and wording shortened; nothing here is live data.</p>
-</div>
+<div class="trust"><div class="in"><small>Programs</small><span class="nv"><img src="../assets/nvidia-inception.svg" alt="NVIDIA Inception member"></span><span>SK AI Hackathon</span><span>Hyundai Motor Group App Challenge</span><span>Kmong Expert</span></div></div>
 
-<section id="gap">
-  <h2>The gap between a model and a result</h2>
-  <p>Most companies already have access to strong models. What they lack is someone who turns that access into a process that runs every day inside their own systems.</p>
-  <div class="cards">
-    <div class="card"><h3>Demos are not deployments</h3><p>A prototype that works on sample data still has to meet real files, permissions, exceptions and people.</p></div>
-    <div class="card"><h3>"Done" is not verified</h3><p>AI-written code often reports success while skipping cases. Someone has to check it who did not build it.</p></div>
-    <div class="card"><h3>Nobody owns it after launch</h3><p>Automations break quietly. Without monitoring and a handover, they are switched off within months.</p></div>
-  </div>
-</section>
+<section class="built" id="built"><div class="head"><span class="kick">WORK</span><h2>From games to business automation,<br>we build and run it ourselves</h2><p class="lede">Every image is a real screen from our own projects, built by the same team the same way.</p></div>
+<div class="row"><figure><img src="../assets/pf/engine.webp" alt="In-house game engine" loading="lazy" decoding="async"><figcaption>In-house game engine</figcaption></figure><figure><img src="../assets/pf/shorts.webp" alt="Automated short videos" loading="lazy" decoding="async"><figcaption>Automated short videos</figcaption></figure><figure><img src="../assets/pf/tkd.webp" alt="Taekwondo game" loading="lazy" decoding="async"><figcaption>Taekwondo game</figcaption></figure><figure><img src="../assets/pf/pleos1.webp" alt="In-car app · Hyundai challenge" loading="lazy" decoding="async"><figcaption>In-car app · Hyundai challenge</figcaption></figure><figure><img src="../assets/pf/ahu.webp" alt="GMP air-handler AI diagnosis" loading="lazy" decoding="async"><figcaption>GMP air-handler AI diagnosis</figcaption></figure><figure><img src="../assets/pf/stone.webp" alt="3D stone-stacking game" loading="lazy" decoding="async"><figcaption>3D stone-stacking game</figcaption></figure><figure><img src="../assets/pf/control.webp" alt="PC & server control app" loading="lazy" decoding="async"><figcaption>PC & server control app</figcaption></figure><figure><img src="../assets/pf/engine.webp" alt="In-house game engine" loading="lazy" decoding="async"><figcaption>In-house game engine</figcaption></figure><figure><img src="../assets/pf/shorts.webp" alt="Automated short videos" loading="lazy" decoding="async"><figcaption>Automated short videos</figcaption></figure><figure><img src="../assets/pf/tkd.webp" alt="Taekwondo game" loading="lazy" decoding="async"><figcaption>Taekwondo game</figcaption></figure><figure><img src="../assets/pf/pleos1.webp" alt="In-car app · Hyundai challenge" loading="lazy" decoding="async"><figcaption>In-car app · Hyundai challenge</figcaption></figure><figure><img src="../assets/pf/ahu.webp" alt="GMP air-handler AI diagnosis" loading="lazy" decoding="async"><figcaption>GMP air-handler AI diagnosis</figcaption></figure><figure><img src="../assets/pf/stone.webp" alt="3D stone-stacking game" loading="lazy" decoding="async"><figcaption>3D stone-stacking game</figcaption></figure><figure><img src="../assets/pf/control.webp" alt="PC & server control app" loading="lazy" decoding="async"><figcaption>PC & server control app</figcaption></figure></div><div class="row r2"><figure><img src="../assets/pf/cutcatch.webp" alt="Screen recorder · Kmong" loading="lazy" decoding="async"><figcaption>Screen recorder · Kmong</figcaption></figure><figure><img src="../assets/pf/taste.webp" alt="Taste Meter web service" loading="lazy" decoding="async"><figcaption>Taste Meter web service</figcaption></figure><figure><img src="../assets/pf/assetpipe.webp" alt="3D asset pipeline" loading="lazy" decoding="async"><figcaption>3D asset pipeline</figcaption></figure><figure><img src="../assets/pf/vocal.webp" alt="Vocal Studio · Kmong" loading="lazy" decoding="async"><figcaption>Vocal Studio · Kmong</figcaption></figure><figure><img src="../assets/pf/asset3d.webp" alt="AI 3D assets" loading="lazy" decoding="async"><figcaption>AI 3D assets</figcaption></figure><figure><img src="../assets/pf/subtitle.webp" alt="Subtitle generator" loading="lazy" decoding="async"><figcaption>Subtitle generator</figcaption></figure><figure><img src="../assets/pf/seller.webp" alt="Seller automation" loading="lazy" decoding="async"><figcaption>Seller automation</figcaption></figure><figure><img src="../assets/pf/cutcatch.webp" alt="Screen recorder · Kmong" loading="lazy" decoding="async"><figcaption>Screen recorder · Kmong</figcaption></figure><figure><img src="../assets/pf/taste.webp" alt="Taste Meter web service" loading="lazy" decoding="async"><figcaption>Taste Meter web service</figcaption></figure><figure><img src="../assets/pf/assetpipe.webp" alt="3D asset pipeline" loading="lazy" decoding="async"><figcaption>3D asset pipeline</figcaption></figure><figure><img src="../assets/pf/vocal.webp" alt="Vocal Studio · Kmong" loading="lazy" decoding="async"><figcaption>Vocal Studio · Kmong</figcaption></figure><figure><img src="../assets/pf/asset3d.webp" alt="AI 3D assets" loading="lazy" decoding="async"><figcaption>AI 3D assets</figcaption></figure><figure><img src="../assets/pf/subtitle.webp" alt="Subtitle generator" loading="lazy" decoding="async"><figcaption>Subtitle generator</figcaption></figure><figure><img src="../assets/pf/seller.webp" alt="Seller automation" loading="lazy" decoding="async"><figcaption>Seller automation</figcaption></figure></div><div class="kinds"><span>Games & engine</span><span>Video automation</span><span>Business automation</span><span>In-car apps</span><span>3D assets</span><span>Products on sale</span></div></section>
 
-<section id="how">
-  <h2>How we work</h2>
-  <p>Five stages, the same every time. You see the spec before any code, and the evidence before anything ships.</p>
-  <ol class="steps">
-    <li><b>Sit with the work</b><span>Map one workflow with the people who run it. Write the rules, exceptions and acceptance tests down first.</span></li>
-    <li><b>Build inside your stack</b><span>Our AI Factory builds in small steps against that spec, on your systems or on-premise.</span></li>
-    <li><b>Prove it</b><span>An independent auditor from another vendor attacks each step. No PASS, no merge.</span></li>
-    <li><b>Run it</b><span>Live monitoring, failure records and fixes while your team uses it for real.</span></li>
-    <li><b>Hand it over</b><span>Source, spec, tests, audit verdicts and a runbook — yours to keep and extend.</span></li>
-  </ol>
-  <p class="method">Internal method: the <a href="../harness/">Red-Sandwich Harness</a> (open specification on <a href="https://github.com/jjangkjy5607-dev/red-sandwich-harness" target="_blank" rel="noopener">GitHub</a>).</p>
-</section>
+<section class="sec ind" id="industries"><span class="kick">SOLUTIONS</span><h2>What we automate</h2><p class="lede">Pick one task your team does by hand every week. We build the automation inside your own systems.</p><div class="grid"><a class="ic" href="mailto:contact@turbowork.kr"><img src="../assets/img/mfg.webp" alt="" loading="lazy"><div><small>Manufacturing · GMP</small><h3>Catch equipment faults early</h3><p>Diagnose causes from equipment history and SOPs.</p></div></a><a class="ic" href="mailto:contact@turbowork.kr"><img src="../assets/img/commerce.webp" alt="" loading="lazy"><div><small>Commerce · Logistics</small><h3>Cut repetitive order work</h3><p>Margins, listings and order sheets handled automatically.</p></div></a><a class="ic" href="mailto:contact@turbowork.kr"><img src="../assets/img/hero.webp" alt="" loading="lazy"><div><small>Operations</small><h3>Know the moment it stops</h3><p>Watch PCs, servers and jobs, and alert right away.</p></div></a></div></section>
 
-<section id="factory">
-  <h2>What we bring on site: the AI Factory</h2>
-  <p>A forward-deployed engineer is only as fast as their tools. Ours is a production line we use on our own products every day.</p>
-  <div class="cards four">
-    <div class="card"><h3>Unattended pipeline</h3><p>One AI session per build step. A runner — not the AI — starts sessions, calls audits and commits.</p></div>
-    <div class="card"><h3>Independent audit</h3><p>Code is judged by a model from another vendor. Only the exact tree that passed is committed.</p></div>
-    <div class="card"><h3>Memory of failures</h3><p>Every failure and every fix goes into a search server (Failure RAG · Success RAG) that the next step reads first.</p></div>
-    <div class="card"><h3>Local-first</h3><p>Our tools run on the user's PC or servers; files are not uploaded unless the job needs it.</p></div>
-  </div>
-</section>
+<section class="sec how" id="how"><div class="in"><span class="kick">PROCESS</span><h2>How we work</h2><p class="lede">The same five steps every time. A model from a different AI company audits every step.</p><ol><li><i>01</i><b>Learn the work</b><span>Rules and acceptance tests first</span></li><li><i>02</i><b>Build</b><span>Inside your own systems</span></li><li><i>03</i><b>Audit</b><span>An independent model checks each step</span></li><li><i>04</i><b>Run</b><span>Fix it while your team uses it</span></li><li><i>05</i><b>Hand over</b><span>Source, specs and runbook</span></li></ol></div></section>
 
-<section id="proof">
-  <h2>Proof from our own floor</h2>
-  <p>We have not delivered for an outside enterprise yet. This is what the same system has done on our own projects since Sept 30, 2026.</p>
-  <div class="stats">
-    <div class="stat"><b>20</b><span>projects run through the pipeline</span></div>
-    <div class="stat"><b>10,000+</b><span>automated tests across the portfolio</span></div>
-    <div class="stat"><b>243</b><span>build steps committed only after audit</span></div>
-    <div class="stat"><b>359</b><span>final-audit verdicts by an independent model</span></div>
-  </div>
-  <p class="note">Source: our own run logs, counts as of 20 Nov 2026 (build steps as of 12 Dec 2026). Audits are a strong filter, not a proof — see <a href="../harness/">our method page</a> for limits.</p>
-</section>
+<section class="sec stats" id="proof"><span class="kick">TRACK RECORD</span><h2>Results on our own projects</h2><div class="sg"><div><b>20</b><span>Projects</span></div><div><b>10,000+</b><span>Automated tests</span></div><div><b>243</b><span>Audited steps</span></div><div><b>359</b><span>Independent verdicts</span></div></div><p class="note">From our own run logs since September 2026. No external client deliveries yet.</p></section>
 
-<section id="built">
-  <h2>Built and running</h2>
-  <p>Work the same team has shipped. Each card states only what is on record.</p>
-  <div class="cards">
-    <div class="card"><img class="shot" src="../assets/p/ahu.webp" alt="AHU dashboard linking unit structure and sensor values (demo data)" loading="lazy" decoding="async"><h3>GMP AHU AI self-diagnosis</h3><div class="meta">SK AI Hackathon · submitted</div><p>Diagnoses clean-room air handlers from PLC history and SOPs; read-only, never writes to the PLC.</p><div class="proof">4 units · 7 synthetic fault scenarios</div></div>
-    <div class="card"><img class="shot" src="../assets/p/pleos1.webp" alt="Pleos Concierge parked screen with comfort controls" loading="lazy" decoding="async"><h3>Pleos Concierge</h3><div class="meta">Hyundai Motor Group in-vehicle app challenge · submitted</div><p>Android Automotive concierge with a safety core that blocks interaction while driving.</p><div class="proof">core 23/23 · demo 48/48 tests</div></div>
-    <div class="card"><img class="shot" src="../assets/p/control.webp" alt="Control Center node board" loading="lazy" decoding="async"><h3>Control Center</h3><div class="meta">Internal operations tool</div><p>Tray app watching PCs, servers and pipelines; exposes a read-only MCP server to AI agents.</p><div class="proof">760 tests passed</div></div>
-    <div class="card"><img class="shot" src="../assets/p/seller.webp" alt="Cross-border seller margin calculator" loading="lazy" decoding="async"><h3>Seller automation</h3><div class="meta">Python · Naver Commerce API</div><p>Margin calculation, listing through the API and order sheets for a cross-border store.</p><div class="proof">528 · 172 tests passed</div></div>
-    <div class="card"><img class="shot" src="../assets/p/vocal.webp" alt="Vocal Studio desktop app" loading="lazy" decoding="async"><h3>Vocal Studio</h3><div class="meta">Desktop app · on sale (Kmong)</div><p>Character TTS and narration to auto-subtitled, synced, mastered video.</p><div class="proof">84 engine tests passed</div></div>
-    <div class="card"><img class="shot" src="../assets/p/coder.webp" alt="Local Coder editor" loading="lazy" decoding="async"><h3>Local Coder</h3><div class="meta">Ollama · on-premise</div><p>Offline coding assistant that runs on a single 12 GB GPU — no code leaves the machine.</p><div class="proof">147 tests passed</div></div>
-  </div>
-  <p class="note">Full portfolio, test counts and dates: <a href="../harness/#portfolio">method page</a>.</p>
-</section>
+<section class="sec team" id="team"><span class="kick">TEAM</span><h2>Small on purpose</h2><div class="grid">
+<div class="card"><h3>Taejin Eom · CEO</h3><p>Leads every project. Payments, deletions and deploys are decided by a person.</p><ul class="facts"><li>TJ Soft · Turbowork</li><li>Reg. 208-08-97463</li><li>Daejeon, Korea</li><li>NVIDIA Inception member</li></ul></div>
+<div class="card"><h3>AI engineering team</h3><p>Builder, reviewer and auditor agents from several AI companies, each with a fixed role.</p><p style="margin-top:20px"><a href="/team/">Meet the AI team →</a></p></div></div></section>
 
-<section id="team">
-  <h2>Who you work with</h2>
-  <p>A small team by design: the founder owns every engagement; AI agents do the building under audit.</p>
-  <p class="honest"><b>Who we are, plainly:</b> one founder working with a crew of AI engineering agents. We have no client logos or testimonials to show yet, so this site shows none. Every number on it comes from our own run logs.</p>
-  <div class="team">
-    <div class="card"><h3>Taejin Eom · Founder</h3><p>Leads scoping, sits with your team, and makes every ship decision. Payments, deletions and deployments are human-only.</p>
-      <ul class="facts"><li><b>TJ Soft</b> · trade name Turbowork</li><li>Business reg. <b>208-08-97463</b></li><li>Daejeon, Korea</li><li><b>NVIDIA Inception</b> member</li></ul></div>
-    <div class="card"><h3>AI engineering crew</h3><p>Builder, reviewer and auditor agents from more than one AI vendor, each with a fixed role. Their faces on our <a href="../team/">team page</a> are AI-generated.</p></div>
-  </div>
-</section>
-
-<section id="contact">
-  <div class="contact">
-    <h2>Start with one workflow</h2>
-    <p>Tell us what your team does by hand every week. We reply with a scope, the acceptance tests we would write first, and what we would need on site.</p>
-    <a class="btn go" href="mailto:contact@turbowork.kr?subject=One%20workflow%20to%20automate">contact@turbowork.kr</a>
-  </div>
-</section>
-
-<footer>
-  Turbowork (TJ Soft) · Daejeon, Republic of Korea · <a href="mailto:contact@turbowork.kr">contact@turbowork.kr</a> ·
-  <a href="https://www.linkedin.com/in/taejin-eom-594b6244b/" target="_blank" rel="noopener">LinkedIn</a> ·
-  <a href="../harness/">Method</a> ·
-  <a href="../wiki/">터보워크 위키 (한국어)</a> ·
-  <a href="../privacy/">Privacy policy</a> ·
-  <a href="/" lang="ko" hreflang="ko" data-lang="ko">한국어</a>
-</footer>
-</div>
-<script src="../assets/upgrade.js" defer></script>
-<script src="../assets/replay.js" defer></script>
-<script src="../assets/lang.js" defer></script>
+<section class="band" id="contact"><h2>Start with one workflow</h2><p>Tell us a task your team does by hand every week. We reply with scope and timeline.</p><a class="tw-btn" href="mailto:contact@turbowork.kr">contact@turbowork.kr</a></section>
+</main>
+<div id="tw-foot"></div>
+<script src="../assets/site.js" defer></script>
 </body>
 </html>

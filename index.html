@@ -4,194 +4,52 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>터보워크 · 기업 현장에 들어가는 AI 엔지니어링</title>
-<meta name="description" content="터보워크는 고객사 현장에 들어가 일하는 AI 엔지니어링 스타트업입니다. 고객 팀 곁에서 업무를 배우고, 고객사 시스템 안에 AI 자동화를 만들고, 단계마다 독립 검수를 거쳐, 스스로 돌아갈 때까지 함께 운영합니다.">
-<meta property="og:type" content="website">
+<meta name="description" content="터보워크는 고객사 현장에 들어가 AI 자동화를 만들고, 독립 검수를 거쳐, 스스로 돌아갈 때까지 운영하는 AI 엔지니어링 회사입니다.">
 <link rel="canonical" href="https://turbowork.kr/">
 <link rel="alternate" hreflang="ko" href="https://turbowork.kr/">
 <link rel="alternate" hreflang="en" href="https://turbowork.kr/en/">
 <link rel="alternate" hreflang="x-default" href="https://turbowork.kr/">
+<meta property="og:type" content="website">
 <meta property="og:url" content="https://turbowork.kr/">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:title" content="터보워크 · 기업 현장에 들어가는 AI 엔지니어링">
-<meta property="og:description" content="고객 팀 곁에서 계속 돌아가는 AI 자동화를 만듭니다. AI 팩토리가 만들고, 독립 검수가 확인하고, 근거와 함께 넘겨드립니다.">
-<meta property="og:image" content="https://turbowork.kr/assets/turbowork-hero.jpg">
-<meta property="og:image:width" content="1280">
-<meta property="og:image:height" content="720">
+<meta property="og:description" content="터보워크는 고객사 현장에 들어가 AI 자동화를 만들고, 독립 검수를 거쳐, 스스로 돌아갈 때까지 운영하는 AI 엔지니어링 회사입니다.">
+<meta property="og:image" content="https://turbowork.kr/assets/img/mobility.webp">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png">
 <link rel="apple-touch-icon" href="/assets/favicon-192.png">
-<meta name="twitter:card" content="summary_large_image">
-<style>
-:root { --bg:#0b0e14; --bg2:#141a24; --fg:#eef1f6; --muted:#9aa3b2; --line:#252c3a; --card:#121822; --a:#ff7a33; --b:#ff4d8d; --ok:#7ee0a8; --red:#ff5a5a; }
-* { box-sizing:border-box; }
-html { background:#0b0e14; }
-body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 "Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,Roboto,sans-serif; }
-a { color:var(--a); }
-.wrap { max-width:1080px; margin:0 auto; padding:0 16px; }
-header.top { display:flex; justify-content:space-between; align-items:center; padding:18px 0; font-size:14px; color:var(--muted); }
-header.top b { color:var(--fg); font-size:17px; letter-spacing:-.01em; }
-header.top nav a { color:var(--muted); text-decoration:none; margin-left:18px; }
-.hero { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); gap:32px; align-items:center; padding:20px 0 0; }
-.eyebrow { display:inline-block; font-size:13px; font-weight:700; color:var(--a); letter-spacing:.04em; text-transform:uppercase; margin:0 0 14px; }
-.hero h1 { font-size:clamp(32px,5vw,50px); line-height:1.07; letter-spacing:-.035em; margin:0 0 16px; }
-.lead { font-size:19px; color:var(--muted); margin:0; max-width:620px; }
-.cta { display:flex; flex-wrap:wrap; gap:12px; margin:26px 0 0; }
-.btn { display:inline-block; padding:13px 22px; border-radius:12px; font-weight:700; text-decoration:none; }
-.btn.go { color:#140c08; background:linear-gradient(90deg,var(--a),var(--b)); box-shadow:0 8px 24px rgba(255,90,90,.25); }
-.btn.ghost { color:var(--fg); border:1px solid var(--line); background:var(--card); }
-.btn:focus-visible { outline:3px solid var(--fg); outline-offset:3px; }
-.glance { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:22px 22px 18px; }
-.glance h2 { font-size:15px; letter-spacing:0; color:var(--muted); margin:0 0 12px; font-weight:600; }
-.glance ol { list-style:none; margin:0; padding:0; counter-reset:g; }
-.glance li { counter-increment:g; display:grid; grid-template-columns:30px minmax(0,1fr); gap:10px; padding:10px 0; border-top:1px solid var(--line); font-size:15px; }
-.glance li:first-child { border-top:0; }
-.glance li::before { content:counter(g); width:26px; height:26px; border-radius:50%; display:grid; place-items:center; font-size:13px; font-weight:700; color:#140c08; background:linear-gradient(135deg,var(--a),var(--b)); }
-.glance li b { display:block; }
-.glance li span { color:var(--muted); font-size:13.5px; }
-.honest { margin:0 0 16px; padding:12px 16px; border:1px dashed var(--line); border-radius:12px; color:var(--muted); font-size:14px; }
-.honest b { color:var(--fg); }
-section { padding:64px 0 8px; }
-h2 { font-size:clamp(24px,3.6vw,34px); letter-spacing:-.025em; margin:0 0 10px; }
-h2 + p { color:var(--muted); max-width:760px; margin:0 0 26px; }
-.cards { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; }
-.cards.four { grid-template-columns:repeat(4,minmax(0,1fr)); }
-.card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px 20px; }
-.card h3 { margin:0 0 6px; font-size:17px; letter-spacing:-.01em; }
-.card p { margin:0; font-size:14.5px; color:#c9cfdb; }
-.card .meta { font-size:12.5px; color:var(--muted); margin:0 0 8px; }
-.card .proof { margin-top:10px; font-size:13px; color:var(--ok); }
-.card img.shot { display:block; width:calc(100% + 40px); margin:-18px -20px 14px; aspect-ratio:16/10; object-fit:cover; object-position:top; border-radius:14px 14px 0 0; border-bottom:1px solid var(--line); background:#0b0e14; }
-.steps { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:12px; margin:0; padding:0; list-style:none; counter-reset:s; }
-.steps li { counter-increment:s; background:var(--card); border:1px solid var(--line); border-top:3px solid var(--a); border-radius:14px; padding:16px 16px 18px; }
-.steps li::before { content:"0" counter(s); display:block; font-size:12px; color:var(--muted); font-weight:700; letter-spacing:.06em; margin-bottom:4px; }
-.steps li b { display:block; font-size:17px; margin-bottom:6px; }
-.steps li span { font-size:14px; color:#c9cfdb; }
-.method { margin:18px 0 0; font-size:14px; color:var(--muted); }
-.stats { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; }
-.stat { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px 18px; }
-.stat b { display:block; font-size:30px; letter-spacing:-.02em; }
-.stat span { color:var(--muted); font-size:14px; }
-.note { font-size:13px; color:var(--muted); margin-top:16px; }
-.team { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:12px; }
-.facts { display:flex; flex-wrap:wrap; gap:8px; margin:14px 0 0; padding:0; list-style:none; }
-.facts li { font-size:13px; color:var(--muted); border:1px solid var(--line); border-radius:999px; padding:4px 12px; }
-.facts li b { color:var(--fg); font-weight:600; }
-.contact { text-align:center; background:var(--card); border:1px solid var(--line); border-radius:18px; padding:36px 20px; }
-.contact h2 { margin-bottom:8px; }
-.contact p { color:var(--muted); margin:0 auto 22px; max-width:620px; }
-footer { margin:64px 0 0; padding:22px 0 40px; border-top:1px solid var(--line); color:var(--muted); font-size:14px; }
-footer a { white-space:nowrap; }
-@media (max-width:900px) { .hero { grid-template-columns:1fr; } .steps { grid-template-columns:repeat(2,minmax(0,1fr)); } .cards.four, .stats { grid-template-columns:repeat(2,minmax(0,1fr)); } }
-@media (max-width:760px) {
-  header.top { flex-wrap:wrap; row-gap:6px; padding:12px 0; }
-  header.top nav { width:100%; display:flex; gap:16px; overflow-x:auto; white-space:nowrap; scrollbar-width:none; padding-bottom:4px; }
-  header.top nav::-webkit-scrollbar { display:none; }
-  header.top nav a { margin-left:0; font-size:13.5px; padding:4px 0; }
-  .cards, .team { grid-template-columns:1fr; }
-  .hero { padding-top:20px; }
-}
-@media (max-width:480px) { .steps, .cards.four, .stats { grid-template-columns:1fr; } .btn { width:100%; text-align:center; } }
-</style>
-<link rel="stylesheet" href="assets/upgrade.css">
-<link rel="stylesheet" href="assets/replay.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Turbowork", "alternateName": ["터보워크", "티제이소프트", "TJ Soft"], "url": "https://turbowork.kr/", "logo": "https://turbowork.kr/assets/icon.png", "foundingDate": "2026-09-30", "founder": {"@type": "Person", "name": "Taejin Eom", "alternateName": "엄태진"}, "address": {"@type": "PostalAddress", "addressLocality": "Daejeon", "addressCountry": "KR"}, "sameAs": ["https://www.linkedin.com/in/taejin-eom-594b6244b/", "https://github.com/jjangkjy5607-dev/red-sandwich-harness"], "description": "Turbowork (TJ Soft) is a forward-deployed AI engineering startup in Daejeon, South Korea. It builds AI automation inside client systems with an audited AI Factory pipeline and stays through operation and handover.", "email": "contact@turbowork.kr"}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Turbowork", "alternateName": ["터보워크", "TJ Soft"], "url": "https://turbowork.kr/"}</script>
+<link rel="preload" as="image" href="assets/img/mobility.webp">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/home.css">
 </head>
-<body>
-<div class="wrap">
-<header class="top"><b>Turbowork</b><nav><a href="#how">일하는 방식</a><a href="#proof">실적</a><a href="#built">만든 것</a><a href="#team">팀</a><a href="#contact">문의</a><a href="wiki/">위키</a></nav><div class="lang" aria-label="언어 선택"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><a href="/" lang="ko" hreflang="ko" data-lang="ko" aria-current="page">한국어</a><a href="/en/" lang="en" hreflang="en" data-lang="en">EN</a></div></header>
+<body data-nav="over">
+<div id="tw-nav"></div>
+<main>
+<section class="hero"><div class="bg" aria-hidden="true"></div><div class="in">
+<p class="word" aria-hidden="true">TURBOWORK</p><h1>현장에서 <em>계속 돌아가는</em> AI 자동화를 만듭니다</h1><p>업무 하나부터 시작해, 만들고 검수하고 운영까지 맡습니다.</p>
+<div class="cta"><a class="tw-btn solid" href="mailto:contact@turbowork.kr">도입 문의하기</a><a class="tw-btn line" href="#built">만든 것 보기</a></div></div>
+<span class="scroll" aria-hidden="true">SCROLL</span></section>
 
-<div class="hero">
-  <div>
-    <p class="eyebrow">현장 상주형 AI 엔지니어링</p>
-    <h1>고객 현장에서<br><span class="grad">계속 돌아가는 AI 자동화</span>를 만듭니다.</h1>
-    <p class="lead">업무 하나부터 시작해, 운영과 인수인계까지 함께합니다.</p>
-    <p class="cta"><a class="btn go" href="mailto:contact@turbowork.kr?subject=%EC%9E%90%EB%8F%99%ED%99%94%ED%95%A0%20%EC%97%85%EB%AC%B4%20%EB%AC%B8%EC%9D%98">업무 하나 맡겨 보기 →</a><a class="btn ghost" href="#how">진행 방식</a></p>
-  </div>
-  <aside class="glance" aria-labelledby="glance-h">
-    <h2 id="glance-h">진행 순서</h2>
-    <ol>
-      <li><div><b>업무 하나로 시작</b><span>매주 반복하는 일 하나부터</span></div></li>
-      <li><div><b>고객사 환경에서 제작</b><span>사내 설치도 가능</span></div></li>
-      <li><div><b>다른 회사 AI가 검수</b><span>통과한 것만 반영</span></div></li>
-      <li><div><b>운영 후 인수인계</b><span>직접 운영할 수 있을 때까지</span></div></li>
-    </ol>
-  </aside>
-</div>
-<div class="rp" data-replay data-p="0" data-words="만드는 중|검수: 불합격|고치는 중|검수: 통과|커밋 완료" aria-label="실제 파이프라인 실행 다시 보기">
-  <div class="rp-head"><span class="rp-live"><i></i>실제 실행 다시 보기</span><span>불합격 → 통과까지 28분</span><span class="rp-badge" aria-live="polite">만드는 중</span></div>
-  <div class="rp-tw"><span class="rp-rail" aria-hidden="true"></span><span class="rp-beam" aria-hidden="true"></span>
-  <ol class="rp-track">
-    <li class="rp-n on"><i>1</i><b>만들기</b></li>
-    <li class="rp-n"><i>2</i><b>검수</b></li>
-    <li class="rp-n"><i>3</i><b>수정</b></li>
-    <li class="rp-n"><i>4</i><b>재검수</b></li>
-    <li class="rp-n"><i>5</i><b>출시</b></li>
-  </ol></div>
-  <ol class="rp-log" hidden><li class="show now"></li><li></li><li></li><li></li><li></li></ol>
-</div>
+<div class="trust"><div class="in"><small>함께한 프로그램</small><span class="nv"><img src="assets/nvidia-inception.svg" alt="NVIDIA Inception 회원사"></span><span>SK AI 해커톤</span><span>현대자동차그룹 앱 챌린지</span><span>크몽 전문가</span></div></div>
 
-<section id="how">
-  <h2>일하는 방식</h2>
-  <ol class="steps">
-    <li><b>업무 파악</b><span>규칙과 합격 기준부터 정합니다</span></li>
-    <li><b>제작</b><span>고객사 시스템 안에서 만듭니다</span></li>
-    <li><b>검증</b><span>다른 회사 AI가 단계마다 검사합니다</span></li>
-    <li><b>운영</b><span>실제로 쓰면서 고쳐 나갑니다</span></li>
-    <li><b>인수인계</b><span>소스와 매뉴얼까지 드립니다</span></li>
-  </ol>
-</section>
+<section class="built" id="built"><div class="head"><span class="kick">WORK</span><h2>게임부터 업무 자동화까지,<br>직접 만들어 돌리고 있습니다</h2><p class="lede">모두 실제 작업 화면입니다. 같은 팀, 같은 방식으로 만들었습니다.</p></div>
+<div class="row"><figure><img src="assets/pf/engine.webp" alt="자체 게임 엔진" loading="lazy" decoding="async"><figcaption>자체 게임 엔진</figcaption></figure><figure><img src="assets/pf/shorts.webp" alt="쇼츠 영상 자동 제작" loading="lazy" decoding="async"><figcaption>쇼츠 영상 자동 제작</figcaption></figure><figure><img src="assets/pf/tkd.webp" alt="태권도 게임" loading="lazy" decoding="async"><figcaption>태권도 게임</figcaption></figure><figure><img src="assets/pf/pleos1.webp" alt="차량용 앱 · 현대차그룹 챌린지" loading="lazy" decoding="async"><figcaption>차량용 앱 · 현대차그룹 챌린지</figcaption></figure><figure><img src="assets/pf/ahu.webp" alt="GMP 공조기 AI 진단" loading="lazy" decoding="async"><figcaption>GMP 공조기 AI 진단</figcaption></figure><figure><img src="assets/pf/stone.webp" alt="3D 돌쌓기 게임" loading="lazy" decoding="async"><figcaption>3D 돌쌓기 게임</figcaption></figure><figure><img src="assets/pf/control.webp" alt="PC·서버 관제 앱" loading="lazy" decoding="async"><figcaption>PC·서버 관제 앱</figcaption></figure><figure><img src="assets/pf/engine.webp" alt="자체 게임 엔진" loading="lazy" decoding="async"><figcaption>자체 게임 엔진</figcaption></figure><figure><img src="assets/pf/shorts.webp" alt="쇼츠 영상 자동 제작" loading="lazy" decoding="async"><figcaption>쇼츠 영상 자동 제작</figcaption></figure><figure><img src="assets/pf/tkd.webp" alt="태권도 게임" loading="lazy" decoding="async"><figcaption>태권도 게임</figcaption></figure><figure><img src="assets/pf/pleos1.webp" alt="차량용 앱 · 현대차그룹 챌린지" loading="lazy" decoding="async"><figcaption>차량용 앱 · 현대차그룹 챌린지</figcaption></figure><figure><img src="assets/pf/ahu.webp" alt="GMP 공조기 AI 진단" loading="lazy" decoding="async"><figcaption>GMP 공조기 AI 진단</figcaption></figure><figure><img src="assets/pf/stone.webp" alt="3D 돌쌓기 게임" loading="lazy" decoding="async"><figcaption>3D 돌쌓기 게임</figcaption></figure><figure><img src="assets/pf/control.webp" alt="PC·서버 관제 앱" loading="lazy" decoding="async"><figcaption>PC·서버 관제 앱</figcaption></figure></div><div class="row r2"><figure><img src="assets/pf/cutcatch.webp" alt="화면 녹화 앱 · 크몽" loading="lazy" decoding="async"><figcaption>화면 녹화 앱 · 크몽</figcaption></figure><figure><img src="assets/pf/taste.webp" alt="맛 측정기 웹서비스" loading="lazy" decoding="async"><figcaption>맛 측정기 웹서비스</figcaption></figure><figure><img src="assets/pf/assetpipe.webp" alt="3D 에셋 파이프라인" loading="lazy" decoding="async"><figcaption>3D 에셋 파이프라인</figcaption></figure><figure><img src="assets/pf/vocal.webp" alt="보컬 스튜디오 · 크몽" loading="lazy" decoding="async"><figcaption>보컬 스튜디오 · 크몽</figcaption></figure><figure><img src="assets/pf/asset3d.webp" alt="AI 3D 에셋" loading="lazy" decoding="async"><figcaption>AI 3D 에셋</figcaption></figure><figure><img src="assets/pf/subtitle.webp" alt="자막 생성기" loading="lazy" decoding="async"><figcaption>자막 생성기</figcaption></figure><figure><img src="assets/pf/seller.webp" alt="셀러 자동화" loading="lazy" decoding="async"><figcaption>셀러 자동화</figcaption></figure><figure><img src="assets/pf/cutcatch.webp" alt="화면 녹화 앱 · 크몽" loading="lazy" decoding="async"><figcaption>화면 녹화 앱 · 크몽</figcaption></figure><figure><img src="assets/pf/taste.webp" alt="맛 측정기 웹서비스" loading="lazy" decoding="async"><figcaption>맛 측정기 웹서비스</figcaption></figure><figure><img src="assets/pf/assetpipe.webp" alt="3D 에셋 파이프라인" loading="lazy" decoding="async"><figcaption>3D 에셋 파이프라인</figcaption></figure><figure><img src="assets/pf/vocal.webp" alt="보컬 스튜디오 · 크몽" loading="lazy" decoding="async"><figcaption>보컬 스튜디오 · 크몽</figcaption></figure><figure><img src="assets/pf/asset3d.webp" alt="AI 3D 에셋" loading="lazy" decoding="async"><figcaption>AI 3D 에셋</figcaption></figure><figure><img src="assets/pf/subtitle.webp" alt="자막 생성기" loading="lazy" decoding="async"><figcaption>자막 생성기</figcaption></figure><figure><img src="assets/pf/seller.webp" alt="셀러 자동화" loading="lazy" decoding="async"><figcaption>셀러 자동화</figcaption></figure></div><div class="kinds"><span>게임 · 엔진</span><span>영상 자동화</span><span>업무 자동화</span><span>차량 앱</span><span>3D 에셋</span><span>판매 중인 프로그램</span></div></section>
 
-<section id="proof">
-  <h2>자체 프로젝트 실적</h2>
-  <div class="stats">
-    <div class="stat"><b>20</b><span>진행한 프로젝트</span></div>
-    <div class="stat"><b>10,000+</b><span>자동 테스트</span></div>
-    <div class="stat"><b>243</b><span>검수 통과 단계</span></div>
-    <div class="stat"><b>359</b><span>독립 검수 판정</span></div>
-  </div>
-  <p class="note">자체 실행 기록 기준 · 외부 납품 실적은 아직 없습니다</p>
-</section>
+<section class="sec ind" id="industries"><span class="kick">SOLUTIONS</span><h2>어떤 일을 자동화하나요</h2><p class="lede">고객사가 매주 손으로 하는 일 하나를 골라, 그 현장 시스템 안에 자동화를 만듭니다.</p><div class="grid"><a class="ic" href="mailto:contact@turbowork.kr"><img src="assets/img/mfg.webp" alt="" loading="lazy"><div><small>제조 · GMP</small><h3>설비 이상을 먼저 찾습니다</h3><p>설비 이력과 작업 기준서로 고장 원인을 진단합니다.</p></div></a><a class="ic" href="mailto:contact@turbowork.kr"><img src="assets/img/commerce.webp" alt="" loading="lazy"><div><small>커머스 · 물류</small><h3>반복 주문 업무를 줄입니다</h3><p>마진 계산, 상품 등록, 주문서 작성을 자동으로 처리합니다.</p></div></a><a class="ic" href="mailto:contact@turbowork.kr"><img src="assets/img/hero.webp" alt="" loading="lazy"><div><small>운영 · 관제</small><h3>멈추면 먼저 알립니다</h3><p>PC·서버·작업 상태를 지켜보고 문제를 바로 알려 줍니다.</p></div></a></div></section>
 
-<section id="built">
-  <h2>만든 것</h2>
-  <div class="cards">
-    <div class="card"><img class="shot" src="assets/p/ahu.webp" alt="공조기 진단 대시보드(데모 데이터)" loading="lazy" decoding="async"><h3>GMP 공조기 AI 진단</h3><div class="meta">SK AI 해커톤 제출</div><div class="proof">가상 고장 시나리오 7종</div></div>
-    <div class="card"><img class="shot" src="assets/p/pleos1.webp" alt="Pleos Concierge 화면" loading="lazy" decoding="async"><h3>Pleos Concierge</h3><div class="meta">현대자동차그룹 앱 챌린지 제출</div><div class="proof">테스트 48/48</div></div>
-    <div class="card"><img class="shot" src="assets/p/control.webp" alt="제어센터 화면" loading="lazy" decoding="async"><h3>제어센터</h3><div class="meta">사내 운영 도구</div><div class="proof">테스트 760개 통과</div></div>
-    <div class="card"><img class="shot" src="assets/p/seller.webp" alt="셀러 마진 계산기" loading="lazy" decoding="async"><h3>셀러 자동화</h3><div class="meta">네이버 커머스 API</div><div class="proof">테스트 528·172개 통과</div></div>
-    <div class="card"><img class="shot" src="assets/p/vocal.webp" alt="보컬 스튜디오 화면" loading="lazy" decoding="async"><h3>보컬 스튜디오</h3><div class="meta">크몽 판매 중</div><div class="proof">엔진 테스트 84개 통과</div></div>
-    <div class="card"><img class="shot" src="assets/p/coder.webp" alt="로컬 코더 화면" loading="lazy" decoding="async"><h3>로컬 코더</h3><div class="meta">오프라인 코딩 도우미</div><div class="proof">테스트 147개 통과</div></div>
-  </div>
-</section>
+<section class="sec how" id="how"><div class="in"><span class="kick">PROCESS</span><h2>일하는 방식</h2><p class="lede">매번 같은 다섯 단계로 진행합니다. 만든 쪽이 아닌 다른 회사 AI가 단계마다 검수합니다.</p><ol><li><i>01</i><b>업무 파악</b><span>규칙과 합격 기준부터 정합니다</span></li><li><i>02</i><b>제작</b><span>고객사 시스템 안에서 만듭니다</span></li><li><i>03</i><b>검수</b><span>다른 회사 AI가 단계마다 검사합니다</span></li><li><i>04</i><b>운영</b><span>실제로 쓰면서 고쳐 나갑니다</span></li><li><i>05</i><b>인수인계</b><span>소스와 매뉴얼까지 드립니다</span></li></ol></div></section>
 
-<section id="team">
-  <h2>팀</h2>
-  <div class="team">
-    <div class="card"><h3>엄태진 · 대표</h3><p>모든 프로젝트를 직접 맡습니다.</p>
-      <ul class="facts"><li><b>티제이소프트</b> · 터보워크</li><li>사업자 <b>208-08-97463</b></li><li>대전</li><li><b>NVIDIA Inception</b></li></ul></div>
-    <div class="card"><h3>AI 엔지니어링 팀</h3><p>역할이 나뉜 AI 에이전트들이 검수를 받으며 만듭니다. <a href="team/">팀 보기</a></p></div>
-  </div>
-</section>
+<section class="sec stats" id="proof"><span class="kick">TRACK RECORD</span><h2>자체 프로젝트 실적</h2><div class="sg"><div><b>20</b><span>진행한 프로젝트</span></div><div><b>10,000+</b><span>자동 테스트</span></div><div><b>243</b><span>검수 통과 단계</span></div><div><b>359</b><span>독립 검수 판정</span></div></div><p class="note">2026년 9월부터의 자체 실행 기록 기준입니다. 외부 납품 실적은 아직 없습니다.</p></section>
 
-<section id="contact">
-  <div class="contact">
-    <h2>업무 하나부터 시작하세요</h2>
-    <a class="btn go" href="mailto:contact@turbowork.kr?subject=%EC%9E%90%EB%8F%99%ED%99%94%ED%95%A0%20%EC%97%85%EB%AC%B4%20%EB%AC%B8%EC%9D%98">contact@turbowork.kr</a>
-  </div>
-</section>
+<section class="sec team" id="team"><span class="kick">TEAM</span><h2>작게, 직접 맡습니다</h2><div class="grid">
+<div class="card"><h3>엄태진 · 대표</h3><p>모든 프로젝트를 직접 맡고, 결제·삭제·배포는 사람이 결정합니다.</p><ul class="facts"><li>티제이소프트 · 터보워크</li><li>사업자 208-08-97463</li><li>대전광역시</li><li>NVIDIA Inception 회원사</li></ul></div>
+<div class="card"><h3>AI 엔지니어링 팀</h3><p>여러 AI 회사의 모델로 꾸린 빌더·리뷰어·검수 에이전트가 역할을 나눠 일합니다.</p><p style="margin-top:20px"><a href="/team/">AI 팀 보기 →</a></p></div></div></section>
 
-<footer>
-  터보워크(티제이소프트) · 대전 · <a href="mailto:contact@turbowork.kr">contact@turbowork.kr</a> ·
-  <a href="https://www.linkedin.com/in/taejin-eom-594b6244b/" target="_blank" rel="noopener">LinkedIn</a> ·
-  <a href="wiki/">위키</a> ·
-  <a href="privacy/">개인정보처리방침</a> ·
-  <a href="/en/" lang="en" hreflang="en" data-lang="en">English</a>
-</footer>
-</div>
-<script src="assets/upgrade.js" defer></script>
-<script src="assets/replay.js" defer></script>
-<script src="assets/lang.js" defer></script>
+<section class="band" id="contact"><h2>업무 하나부터 시작하세요</h2><p>매주 손으로 하는 일을 알려 주시면 범위와 일정을 정리해 답장드립니다.</p><a class="tw-btn" href="mailto:contact@turbowork.kr">contact@turbowork.kr</a></section>
+</main>
+<div id="tw-foot"></div>
+<script src="assets/site.js" defer></script>
 </body>
 </html>
